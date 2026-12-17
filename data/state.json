@@ -1,11 +1,13 @@
 {
   "seen_news_keys": [
     "44eee68461077085",
-    "8d1888687558910a"
+    "8d1888687558910a",
+    "db1033cd0bcb6502"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
-    "Jaipur real estate 2026: 8 locations with ongoing projects, prices & key risks"
+    "Jaipur real estate 2026: 8 locations with ongoing projects, prices & key risks",
+    "Lucknow, Jaipur, Indore or Kochi: Which emerging property market suits your investment goals?"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check"
@@ -14,10 +16,11 @@
   "recent_post_types": [
     "news",
     "news",
-    "edu:buyer_guide"
+    "edu:buyer_guide",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
-    "2026-12-17": 3
+    "2026-12-17": 4
   }
 }
