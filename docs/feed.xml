@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Jaipur Real Estate Info &amp; Education</title>
+    <link>https://example.github.io/jaipur-realestate-bot/</link>
+    <description>Automated educational &amp; news updates on Jaipur real estate (English, Hindi &amp; Hinglish).</description>
+    <language>en-in</language>
+  </channel>
+</rss>

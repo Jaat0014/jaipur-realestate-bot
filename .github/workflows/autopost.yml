@@ -1,0 +1,65 @@
+name: Jaipur Real Estate X Auto-Post
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Preview without writing RSS feed or posting to X"
+        required: false
+        default: "false"
+  schedule:
+    # 12 runs/day in IST (UTC+05:30), spaced 75-90 mins apart from 07:30 to 22:15 IST.
+    # Add up to 3 more cron lines and set MAX_POSTS_PER_DAY=15 if you want 15 posts/day.
+    - cron: "0 2 * * *"    # 07:30 IST
+    - cron: "15 3 * * *"   # 08:45 IST
+    - cron: "30 4 * * *"   # 10:00 IST
+    - cron: "45 5 * * *"   # 11:15 IST
+    - cron: "0 7 * * *"    # 12:30 IST
+    - cron: "15 8 * * *"   # 13:45 IST
+    - cron: "30 9 * * *"   # 15:00 IST
+    - cron: "0 11 * * *"   # 16:30 IST
+    - cron: "30 12 * * *"  # 18:00 IST
+    - cron: "0 14 * * *"   # 19:30 IST
+    - cron: "30 15 * * *"  # 21:00 IST
+    - cron: "45 16 * * *"  # 22:15 IST
+
+permissions:
+  contents: write
+
+jobs:
+  autopost:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate and publish X post
+        env:
+          PUBLISH_MODE: ${{ vars.PUBLISH_MODE || 'rss' }}
+          FEED_LINK: ${{ vars.FEED_LINK || 'https://example.github.io/jaipur-realestate-bot/' }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          POST_LANGUAGE: ${{ vars.POST_LANGUAGE || 'rotate' }}
+          MAX_POSTS_PER_DAY: ${{ vars.MAX_POSTS_PER_DAY || '12' }}
+          INCLUDE_NEWS_LINKS: ${{ vars.INCLUDE_NEWS_LINKS || 'false' }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: python main.py
+
+      - name: Commit updated state and RSS feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet data/state.json docs/feed.xml; then
+            git add data/state.json docs/feed.xml
+            git commit -m "chore: publish new X post and update state [skip ci]"
+            git pull --rebase
+            git push
+          fi
