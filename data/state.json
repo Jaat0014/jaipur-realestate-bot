@@ -4,14 +4,16 @@
     "8d1888687558910a",
     "db1033cd0bcb6502",
     "fd16d1006566eb1a",
-    "152950173d4c3c38"
+    "152950173d4c3c38",
+    "2909d063b8882321"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
     "Jaipur real estate 2026: 8 locations with ongoing projects, prices & key risks",
     "Lucknow, Jaipur, Indore or Kochi: Which emerging property market suits your investment goals?",
     "Jaipur Police Act On Land Fraud Complaints Against Real Estate Firm",
-    "Jaipur's commercial real estate market set to add 6.62 million sq. ft by 2028: JLL"
+    "Jaipur's commercial real estate market set to add 6.62 million sq. ft by 2028: JLL",
+    "Rs. 35,000 a Sq Ft? Jaipur Is Quietly Becoming India’s Next Ultra-Luxury Housing Market"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check"
@@ -26,11 +28,12 @@
     "news",
     "news",
     "poll",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-17": 5,
-    "2026-12-18": 2
+    "2026-12-18": 3
   }
 }
