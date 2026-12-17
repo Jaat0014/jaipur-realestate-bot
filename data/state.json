@@ -1,17 +1,20 @@
 {
   "seen_news_keys": [
-    "44eee68461077085"
+    "44eee68461077085",
+    "8d1888687558910a"
   ],
   "seen_news_titles": [
-    "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape"
+    "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
+    "Jaipur real estate 2026: 8 locations with ongoing projects, prices & key risks"
   ],
   "recent_topic_ids": [],
   "recent_poll_ids": [],
   "recent_post_types": [
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
-    "2026-12-17": 1
+    "2026-12-17": 2
   }
 }
