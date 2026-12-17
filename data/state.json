@@ -7,14 +7,17 @@
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
     "Jaipur real estate 2026: 8 locations with ongoing projects, prices & key risks"
   ],
-  "recent_topic_ids": [],
+  "recent_topic_ids": [
+    "rera_rajasthan_check"
+  ],
   "recent_poll_ids": [],
   "recent_post_types": [
     "news",
-    "news"
+    "news",
+    "edu:buyer_guide"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
-    "2026-12-17": 2
+    "2026-12-17": 3
   }
 }
