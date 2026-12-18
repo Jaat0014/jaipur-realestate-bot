@@ -24,7 +24,8 @@
     "jda_patta_vs_society_patta"
   ],
   "recent_poll_ids": [
-    "poll_gpa_validity"
+    "poll_gpa_validity",
+    "poll_next_topic_vote"
   ],
   "recent_post_types": [
     "news",
@@ -37,11 +38,12 @@
     "news",
     "edu:rules",
     "news",
-    "news"
+    "news",
+    "poll"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-17": 5,
-    "2026-12-18": 6
+    "2026-12-18": 7
   }
 }
