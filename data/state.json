@@ -7,7 +7,8 @@
     "152950173d4c3c38",
     "2909d063b8882321",
     "df9752c9e7de3cf0",
-    "ef4fa862233d10d0"
+    "ef4fa862233d10d0",
+    "9668d0f7d2879252"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -17,7 +18,8 @@
     "Jaipur's commercial real estate market set to add 6.62 million sq. ft by 2028: JLL",
     "Rs. 35,000 a Sq Ft? Jaipur Is Quietly Becoming India’s Next Ultra-Luxury Housing Market",
     "Jaipur development body's tribunal order puts commercial use of residential land under spotlight",
-    "Jaipur emerges as a leading Tier-II commercial real estate hub, says JLL"
+    "Jaipur emerges as a leading Tier-II commercial real estate hub, says JLL",
+    "Housing prices rise 5.5% in Q2 FY27 across 18 cities; Jaipur, Lucknow, Kanpur lead gains: RBI"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -29,7 +31,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "edu:buyer_guide",
     "news",
     "news",
@@ -39,11 +40,12 @@
     "edu:rules",
     "news",
     "news",
-    "poll"
+    "poll",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
-    "2026-12-18": 7
+    "2026-12-18": 8
   }
 }
