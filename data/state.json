@@ -16,7 +16,8 @@
     "Rs. 35,000 a Sq Ft? Jaipur Is Quietly Becoming India’s Next Ultra-Luxury Housing Market"
   ],
   "recent_topic_ids": [
-    "rera_rajasthan_check"
+    "rera_rajasthan_check",
+    "jda_patta_vs_society_patta"
   ],
   "recent_poll_ids": [
     "poll_gpa_validity"
@@ -29,11 +30,12 @@
     "news",
     "poll",
     "news",
-    "news"
+    "news",
+    "edu:rules"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-17": 5,
-    "2026-12-18": 3
+    "2026-12-18": 4
   }
 }
