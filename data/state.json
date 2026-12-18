@@ -25,14 +25,14 @@
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
-    "jda_patta_vs_society_patta"
+    "jda_patta_vs_society_patta",
+    "sikar_road_vidhyadhar_profile"
   ],
   "recent_poll_ids": [
     "poll_gpa_validity",
     "poll_next_topic_vote"
   ],
   "recent_post_types": [
-    "edu:buyer_guide",
     "news",
     "news",
     "poll",
@@ -43,11 +43,12 @@
     "news",
     "poll",
     "news",
-    "news"
+    "news",
+    "edu:locality"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-17": 5,
-    "2026-12-18": 9
+    "2026-12-18": 10
   }
 }
