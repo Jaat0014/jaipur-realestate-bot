@@ -11,7 +11,8 @@
     "9668d0f7d2879252",
     "ec1cea101bc820bb",
     "2e14906eb7c7466f",
-    "3db0ee542fe1f219"
+    "3db0ee542fe1f219",
+    "c3e339d932b77393"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -25,7 +26,8 @@
     "Housing prices rise 5.5% in Q2 FY27 across 18 cities; Jaipur, Lucknow, Kanpur lead gains: RBI",
     "Contempt plea in SC flags JDA's inaction against illegal Jaipur colony despite inspection report",
     "Jaipur Property Boom: Who is Driving Prices Beyond Middle-Class Reach?",
-    "Jaipur Emerges as One of India’s Leading Tier II Commercial Real Estate Markets"
+    "Jaipur Emerges as One of India’s Leading Tier II Commercial Real Estate Markets",
+    "JDA razes properties on New Sanganer Road; 27 secure HC relief"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -39,7 +41,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "edu:rules",
     "news",
     "news",
@@ -49,12 +50,13 @@
     "edu:locality",
     "news",
     "news",
-    "poll"
+    "poll",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
-    "2026-12-19": 1
+    "2026-12-19": 2
   }
 }
