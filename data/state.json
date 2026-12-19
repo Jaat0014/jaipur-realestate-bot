@@ -19,7 +19,8 @@
     "732deeea0b9fc19e",
     "33f50811e694e8d3",
     "108d43958ef36e23",
-    "0326044969d52d4c"
+    "0326044969d52d4c",
+    "c1a01b8e95e51bad"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -41,7 +42,8 @@
     "Top 7 residential areas in Jaipur with high property value",
     "UP looks up land records after Rajasthan stakes claim to Jaipur State legacy in Kashi",
     "Jaipur metro phase-II project construction begins",
-    "Manglam Group to invest ₹1,000 crore in commercial project on Jaipur-Ajmer Highway"
+    "Manglam Group to invest ₹1,000 crore in commercial project on Jaipur-Ajmer Highway",
+    "Man out on bail murders brother over long-standing property row in Jaipur"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -59,7 +61,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "edu:buyer_guide",
     "news",
     "news",
@@ -69,13 +70,14 @@
     "edu:buyer_guide",
     "news",
     "news",
-    "poll"
+    "poll",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
     "2026-12-19": 12,
-    "2026-12-20": 1
+    "2026-12-20": 2
   }
 }
