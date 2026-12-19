@@ -43,7 +43,8 @@
     "rera_rajasthan_check",
     "jda_patta_vs_society_patta",
     "sikar_road_vidhyadhar_profile",
-    "encumbrance_chain_of_title"
+    "encumbrance_chain_of_title",
+    "home_loan_sanction_vs_legal_check"
   ],
   "recent_poll_ids": [
     "poll_gpa_validity",
@@ -52,7 +53,6 @@
     "poll_90b_meaning"
   ],
   "recent_post_types": [
-    "edu:locality",
     "news",
     "news",
     "poll",
@@ -63,12 +63,13 @@
     "news",
     "poll",
     "news",
-    "news"
+    "news",
+    "edu:buyer_guide"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
-    "2026-12-19": 9
+    "2026-12-19": 10
   }
 }
