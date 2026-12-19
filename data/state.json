@@ -17,7 +17,8 @@
     "06760b78ab47653a",
     "a540fd9d60d594e8",
     "732deeea0b9fc19e",
-    "33f50811e694e8d3"
+    "33f50811e694e8d3",
+    "108d43958ef36e23"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -37,7 +38,8 @@
     "Jaipur development body temporarily halts action against 'illegal' commercial establishments",
     "What’s Turning Jaipur into India’s Next Big Luxury Housing Market?",
     "Top 7 residential areas in Jaipur with high property value",
-    "UP looks up land records after Rajasthan stakes claim to Jaipur State legacy in Kashi"
+    "UP looks up land records after Rajasthan stakes claim to Jaipur State legacy in Kashi",
+    "Jaipur metro phase-II project construction begins"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -54,7 +56,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "poll",
     "news",
     "news",
@@ -64,12 +65,13 @@
     "poll",
     "news",
     "news",
-    "edu:buyer_guide"
+    "edu:buyer_guide",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
-    "2026-12-19": 10
+    "2026-12-19": 11
   }
 }
