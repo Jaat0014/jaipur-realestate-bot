@@ -18,7 +18,8 @@
     "a540fd9d60d594e8",
     "732deeea0b9fc19e",
     "33f50811e694e8d3",
-    "108d43958ef36e23"
+    "108d43958ef36e23",
+    "0326044969d52d4c"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -39,7 +40,8 @@
     "What’s Turning Jaipur into India’s Next Big Luxury Housing Market?",
     "Top 7 residential areas in Jaipur with high property value",
     "UP looks up land records after Rajasthan stakes claim to Jaipur State legacy in Kashi",
-    "Jaipur metro phase-II project construction begins"
+    "Jaipur metro phase-II project construction begins",
+    "Manglam Group to invest ₹1,000 crore in commercial project on Jaipur-Ajmer Highway"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -55,7 +57,6 @@
     "poll_90b_meaning"
   ],
   "recent_post_types": [
-    "news",
     "poll",
     "news",
     "news",
@@ -66,12 +67,13 @@
     "news",
     "news",
     "edu:buyer_guide",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
-    "2026-12-19": 11
+    "2026-12-19": 12
   }
 }
