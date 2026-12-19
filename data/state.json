@@ -13,7 +13,8 @@
     "2e14906eb7c7466f",
     "3db0ee542fe1f219",
     "c3e339d932b77393",
-    "3c1e22a428e3bd22"
+    "3c1e22a428e3bd22",
+    "06760b78ab47653a"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -29,7 +30,8 @@
     "Jaipur Property Boom: Who is Driving Prices Beyond Middle-Class Reach?",
     "Jaipur Emerges as One of India’s Leading Tier II Commercial Real Estate Markets",
     "JDA razes properties on New Sanganer Road; 27 secure HC relief",
-    "Jaipur man turned down Rs 15 lakh Gurgaon flat in 2006, now worth Rs 1.5 crore, says he has no regrets: 'S"
+    "Jaipur man turned down Rs 15 lakh Gurgaon flat in 2006, now worth Rs 1.5 crore, says he has no regrets: 'S",
+    "Jaipur development body temporarily halts action against 'illegal' commercial establishments"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -44,7 +46,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "poll",
     "news",
     "news",
@@ -54,12 +55,13 @@
     "poll",
     "news",
     "news",
-    "edu:buyer_guide"
+    "edu:buyer_guide",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
-    "2026-12-19": 4
+    "2026-12-19": 5
   }
 }
