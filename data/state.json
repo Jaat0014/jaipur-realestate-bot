@@ -21,7 +21,8 @@
     "108d43958ef36e23",
     "0326044969d52d4c",
     "c1a01b8e95e51bad",
-    "9c89cc273384590b"
+    "9c89cc273384590b",
+    "5e15e1f67a1a7975"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -45,7 +46,8 @@
     "Jaipur metro phase-II project construction begins",
     "Manglam Group to invest ₹1,000 crore in commercial project on Jaipur-Ajmer Highway",
     "Man out on bail murders brother over long-standing property row in Jaipur",
-    "Fake owners, forged deeds: Five arrested in Jaipur land fraud racket"
+    "Fake owners, forged deeds: Five arrested in Jaipur land fraud racket",
+    "ED to record statements of Jaipur farmers alleging land grab by developers"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -64,7 +66,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "poll",
     "news",
     "news",
@@ -74,13 +75,14 @@
     "poll",
     "news",
     "news",
-    "edu:locality"
+    "edu:locality",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
     "2026-12-19": 12,
-    "2026-12-20": 4
+    "2026-12-20": 5
   }
 }
