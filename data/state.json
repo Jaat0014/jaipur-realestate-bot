@@ -26,7 +26,8 @@
     "31cf3629969afba0",
     "95a1ccaab0dd8291",
     "a92eaf2a6d546137",
-    "665a815432bb35cb"
+    "665a815432bb35cb",
+    "15e4257e6f3837c4"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -55,7 +56,8 @@
     "PropertyCIBIL: Jaipur-Based Property Verification Company Bringing Greater Transparency to Real Estate",
     "Using Residential Property for a Resort or Business? Jaipur Tribunal Order Puts Owners on Notice",
     "Jaipur developer moves SC over alleged commercial use of residential land, seeks directions to civic authori..",
-    "Jaipur shocker: Woman arrested for killing mother over govt job and property"
+    "Jaipur shocker: Woman arrested for killing mother over govt job and property",
+    "7 key residential areas in Jaipur shaping the city’s real estate market"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -74,7 +76,6 @@
     "poll_gpa_validity"
   ],
   "recent_post_types": [
-    "news",
     "poll",
     "news",
     "news",
@@ -85,13 +86,14 @@
     "news",
     "news",
     "edu:buyer_guide",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
     "2026-12-19": 12,
-    "2026-12-20": 11
+    "2026-12-20": 12
   }
 }
