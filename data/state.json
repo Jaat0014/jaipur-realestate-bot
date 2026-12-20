@@ -52,7 +52,8 @@
     "jda_patta_vs_society_patta",
     "sikar_road_vidhyadhar_profile",
     "encumbrance_chain_of_title",
-    "home_loan_sanction_vs_legal_check"
+    "home_loan_sanction_vs_legal_check",
+    "mansarovar_extension_overview"
   ],
   "recent_poll_ids": [
     "poll_gpa_validity",
@@ -62,7 +63,6 @@
     "poll_jaipur_corridor_watch"
   ],
   "recent_post_types": [
-    "edu:buyer_guide",
     "news",
     "news",
     "poll",
@@ -73,13 +73,14 @@
     "news",
     "poll",
     "news",
-    "news"
+    "news",
+    "edu:locality"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
     "2026-12-19": 12,
-    "2026-12-20": 3
+    "2026-12-20": 4
   }
 }
