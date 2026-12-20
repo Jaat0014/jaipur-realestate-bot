@@ -24,7 +24,8 @@
     "9c89cc273384590b",
     "5e15e1f67a1a7975",
     "31cf3629969afba0",
-    "95a1ccaab0dd8291"
+    "95a1ccaab0dd8291",
+    "a92eaf2a6d546137"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -51,7 +52,8 @@
     "Fake owners, forged deeds: Five arrested in Jaipur land fraud racket",
     "ED to record statements of Jaipur farmers alleging land grab by developers",
     "PropertyCIBIL: Jaipur-Based Property Verification Company Bringing Greater Transparency to Real Estate",
-    "Using Residential Property for a Resort or Business? Jaipur Tribunal Order Puts Owners on Notice"
+    "Using Residential Property for a Resort or Business? Jaipur Tribunal Order Puts Owners on Notice",
+    "Jaipur developer moves SC over alleged commercial use of residential land, seeks directions to civic authori.."
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -69,7 +71,6 @@
     "poll_gpa_validity"
   ],
   "recent_post_types": [
-    "news",
     "edu:buyer_guide",
     "news",
     "news",
@@ -80,13 +81,14 @@
     "news",
     "news",
     "poll",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
     "2026-12-19": 12,
-    "2026-12-20": 8
+    "2026-12-20": 9
   }
 }
