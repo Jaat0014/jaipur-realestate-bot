@@ -29,7 +29,8 @@
     "665a815432bb35cb",
     "15e4257e6f3837c4",
     "a521b4a4c8a78ec0",
-    "e87e623b0fc9ad1d"
+    "e87e623b0fc9ad1d",
+    "5a03d5684911a2f8"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -61,7 +62,8 @@
     "Jaipur shocker: Woman arrested for killing mother over govt job and property",
     "7 key residential areas in Jaipur shaping the city’s real estate market",
     "Jaipur Metro Phase 2: How the ₹13,000 crore mega corridor could transform connectivity and trigger a real",
-    "Manglam Group Unveils ₹1,000 Crore PinkWest, Shaping West Jaipur's Next Commercial Landmark"
+    "Manglam Group Unveils ₹1,000 Crore PinkWest, Shaping West Jaipur's Next Commercial Landmark",
+    "Union cabinet approves Jaipur metro project phase-II costing over ₹13,000 crore"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -82,7 +84,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "poll",
     "news",
     "news",
@@ -92,14 +93,15 @@
     "poll",
     "news",
     "news",
-    "edu:buyer_guide"
+    "edu:buyer_guide",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
     "2026-12-19": 12,
     "2026-12-20": 12,
-    "2026-12-21": 4
+    "2026-12-21": 5
   }
 }
