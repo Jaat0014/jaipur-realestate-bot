@@ -70,7 +70,8 @@
     "encumbrance_chain_of_title",
     "home_loan_sanction_vs_legal_check",
     "mansarovar_extension_overview",
-    "jaipur_metro_water_civic_check"
+    "jaipur_metro_water_civic_check",
+    "plot_vs_apartment_jaipur"
   ],
   "recent_poll_ids": [
     "poll_carpet_vs_super",
@@ -80,7 +81,6 @@
     "poll_next_topic_vote"
   ],
   "recent_post_types": [
-    "edu:locality",
     "news",
     "news",
     "poll",
@@ -91,14 +91,15 @@
     "news",
     "poll",
     "news",
-    "news"
+    "news",
+    "edu:buyer_guide"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
     "2026-12-19": 12,
     "2026-12-20": 12,
-    "2026-12-21": 3
+    "2026-12-21": 4
   }
 }
