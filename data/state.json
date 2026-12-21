@@ -31,7 +31,8 @@
     "a521b4a4c8a78ec0",
     "e87e623b0fc9ad1d",
     "5a03d5684911a2f8",
-    "903bb6167de62dac"
+    "903bb6167de62dac",
+    "adc792ddc9f05555"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -65,7 +66,8 @@
     "Jaipur Metro Phase 2: How the ₹13,000 crore mega corridor could transform connectivity and trigger a real",
     "Manglam Group Unveils ₹1,000 Crore PinkWest, Shaping West Jaipur's Next Commercial Landmark",
     "Union cabinet approves Jaipur metro project phase-II costing over ₹13,000 crore",
-    "Manglam Group unveils ₹400 cr commercial real estate project in Jaipur"
+    "Manglam Group unveils ₹400 cr commercial real estate project in Jaipur",
+    "Jaipur development body expansion of no benefit to residential areas on outskirts"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -86,7 +88,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "edu:buyer_guide",
     "news",
     "news",
@@ -96,14 +97,15 @@
     "edu:buyer_guide",
     "news",
     "news",
-    "poll"
+    "poll",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
     "2026-12-19": 12,
     "2026-12-20": 12,
-    "2026-12-21": 7
+    "2026-12-21": 8
   }
 }
