@@ -33,7 +33,8 @@
     "5a03d5684911a2f8",
     "903bb6167de62dac",
     "adc792ddc9f05555",
-    "499df03db398197c"
+    "499df03db398197c",
+    "1b55acbba1d01b00"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -69,7 +70,8 @@
     "Union cabinet approves Jaipur metro project phase-II costing over ₹13,000 crore",
     "Manglam Group unveils ₹400 cr commercial real estate project in Jaipur",
     "Jaipur development body expansion of no benefit to residential areas on outskirts",
-    "Ashiana Housing to invest ₹186 crore in first phase of Jaipur project"
+    "Ashiana Housing to invest ₹186 crore in first phase of Jaipur project",
+    "Jaipur Property Dealer Targeted in Drive-By Shooting"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -91,7 +93,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "poll",
     "news",
     "news",
@@ -101,15 +102,16 @@
     "poll",
     "news",
     "news",
-    "edu:locality"
+    "edu:locality",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
     "2026-12-19": 12,
     "2026-12-20": 12,
     "2026-12-21": 8,
-    "2026-12-22": 2
+    "2026-12-22": 3
   }
 }
