@@ -5,7 +5,21 @@
     <link>https://example.github.io/jaipur-realestate-bot/</link>
     <description>Automated educational &amp; news updates on Jaipur real estate (English, Hindi &amp; Hinglish).</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:35:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:29:30 +0000</lastBuildDate>
+    <item>
+      <title>Quick Quiz: Under RERA rules, which area metric represents the actual usable space inside your walls</title>
+      <description>क्विज: RERA नियमों के तहत दीवारों के अंदर की वास्तविक उपयोग योग्य जगह को क्या कहते हैं?
+
+A) सुपर बिल्ट-अप एरिया
+B) कार्पेट एरिया
+C) FAR एरिया
+D) सेटबैक एरिया
+
+अपना उत्तर A/B/C/D कमेंट करें! #JaipurRealEstate</description>
+      <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-1d6f4889c7eca230</link>
+      <guid isPermaLink="false">jaipur-re-1d6f4889c7eca230</guid>
+      <pubDate>Mon, 21 Dec 2026 16:29:30 +0000</pubDate>
+    </item>
     <item>
       <title>Manglam Group unveils ₹400 cr commercial real estate project in Jaipur</title>
       <description>Jaipur Real Estate Update: Manglam Group unveils ₹400 cr commercial real estate project in Jaipur
@@ -427,16 +441,6 @@ JDA अप्रूव्ड पट्टे वाली प्रॉपर्�
       <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-9b62d89d67ad84b7</link>
       <guid isPermaLink="false">jaipur-re-9b62d89d67ad84b7</guid>
       <pubDate>Fri, 18 Dec 2026 07:34:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rs. 35,000 a Sq Ft? Jaipur Is Quietly Becoming India’s Next Ultra-Luxury Housing Market</title>
-      <description>Jaipur Real Estate Update: Rs. 35,000 a Sq Ft? Jaipur Is Quietly Becoming India’s Next Ultra-Luxury Housing Market
-
-(Source: ANI News)
-#JaipurRealEstate</description>
-      <link>https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSVZoaURnTUxQWE9fR3FIaDd3TDVQbTJ4TjFBd2ZaZHZsRUtDNDR6YzhVQUY4SlZyMnNwODgwdF9IYjVjc1paUXh1bnlQdzZ2VGp4VWRtWFNib1dWUDF5WXAtRmlaZnBPUThPbzRtMGZPUXZEUHF5MUhjempLT0p5UTlleVR1Tmc1ZjV3OTd6ekJfeGYxUjBHcnF6OFo3eTlzVVVYd294cllOcmZySVdrVWh0WVZWUXBRZm1acFRnS2F4UXNMbXRFLXBaV2UtWFVMLVIzeg?oc=5</link>
-      <guid isPermaLink="false">jaipur-re-81ecb0507459c074</guid>
-      <pubDate>Thu, 17 Dec 2026 20:47:25 +0000</pubDate>
     </item>
   </channel>
 </rss>
