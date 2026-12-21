@@ -35,7 +35,8 @@
     "adc792ddc9f05555",
     "499df03db398197c",
     "1b55acbba1d01b00",
-    "181c2e53876ddaa6"
+    "181c2e53876ddaa6",
+    "a787e0c37bbaed9d"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -73,7 +74,8 @@
     "Jaipur development body expansion of no benefit to residential areas on outskirts",
     "Ashiana Housing to invest ₹186 crore in first phase of Jaipur project",
     "Jaipur Property Dealer Targeted in Drive-By Shooting",
-    "Jaipur: Rajdarbar Developments lodges complaint alleging violation of court order, illegal excavation"
+    "Jaipur: Rajdarbar Developments lodges complaint alleging violation of court order, illegal excavation",
+    "Ashiana Housing to invest close to ₹560 crore in housing project in Jaipur; to launch first phase in June | Real Estate News"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -95,7 +97,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "edu:buyer_guide",
     "news",
     "news",
@@ -105,15 +106,16 @@
     "edu:locality",
     "news",
     "news",
-    "poll"
+    "poll",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
     "2026-12-19": 12,
     "2026-12-20": 12,
     "2026-12-21": 8,
-    "2026-12-22": 5
+    "2026-12-22": 6
   }
 }
