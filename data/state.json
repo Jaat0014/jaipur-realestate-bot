@@ -97,7 +97,8 @@
     "jaipur_metro_water_civic_check",
     "plot_vs_apartment_jaipur",
     "tonk_road_sitapura_profile",
-    "myth_high_fdi_or_guaranteed_return"
+    "myth_high_fdi_or_guaranteed_return",
+    "jda_master_plan_zoning"
   ],
   "recent_poll_ids": [
     "poll_gpa_validity",
@@ -107,7 +108,6 @@
     "poll_jaipur_corridor_watch"
   ],
   "recent_post_types": [
-    "edu:locality",
     "news",
     "news",
     "poll",
@@ -118,9 +118,10 @@
     "news",
     "poll",
     "news",
-    "news"
+    "news",
+    "edu:rules"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -128,6 +129,6 @@
     "2026-12-20": 12,
     "2026-12-21": 8,
     "2026-12-22": 12,
-    "2026-12-23": 1
+    "2026-12-23": 2
   }
 }
