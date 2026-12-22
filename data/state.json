@@ -40,7 +40,8 @@
     "0ebd622aa12fd144",
     "a63817a2dc533c9d",
     "b3ebf0c38c4e4b01",
-    "eed9beb2087b76ab"
+    "eed9beb2087b76ab",
+    "78816130c1a589cf"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -83,7 +84,8 @@
     "Premium Homes Gain Ground As Jaipur's Housing Market Evolves",
     "Jaipur's draft master plan 2047 lacks central government's guidelines: Experts",
     "Jaipur on High Alert: Internet Shut, 3,000 Police Deployed as JDA Demolishes Religious Structures for Road Widening",
-    "Accor Brings TRIBE Hotels to India with Jaipur Property"
+    "Accor Brings TRIBE Hotels to India with Jaipur Property",
+    "ITAT Jaipur Deletes ₹11 Lakh Section 271D Penalty on Cash Property Sale"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -105,7 +107,6 @@
     "poll_jaipur_corridor_watch"
   ],
   "recent_post_types": [
-    "news",
     "edu:locality",
     "news",
     "news",
@@ -116,15 +117,17 @@
     "news",
     "news",
     "poll",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
     "2026-12-19": 12,
     "2026-12-20": 12,
     "2026-12-21": 8,
-    "2026-12-22": 12
+    "2026-12-22": 12,
+    "2026-12-23": 1
   }
 }
