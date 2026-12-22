@@ -38,7 +38,8 @@
     "181c2e53876ddaa6",
     "a787e0c37bbaed9d",
     "0ebd622aa12fd144",
-    "a63817a2dc533c9d"
+    "a63817a2dc533c9d",
+    "b3ebf0c38c4e4b01"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -79,7 +80,8 @@
     "Jaipur: Rajdarbar Developments lodges complaint alleging violation of court order, illegal excavation",
     "Ashiana Housing to invest close to ₹560 crore in housing project in Jaipur; to launch first phase in June | Real Estate News",
     "Premium Homes Gain Ground As Jaipur's Housing Market Evolves",
-    "Jaipur's draft master plan 2047 lacks central government's guidelines: Experts"
+    "Jaipur's draft master plan 2047 lacks central government's guidelines: Experts",
+    "Jaipur on High Alert: Internet Shut, 3,000 Police Deployed as JDA Demolishes Religious Structures for Road Widening"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -101,7 +103,6 @@
     "poll_90b_meaning"
   ],
   "recent_post_types": [
-    "news",
     "poll",
     "news",
     "news",
@@ -112,15 +113,16 @@
     "news",
     "news",
     "edu:myth_buster",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
     "2026-12-19": 12,
     "2026-12-20": 12,
     "2026-12-21": 8,
-    "2026-12-22": 9
+    "2026-12-22": 10
   }
 }
