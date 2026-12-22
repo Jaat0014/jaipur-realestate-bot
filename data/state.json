@@ -39,7 +39,8 @@
     "a787e0c37bbaed9d",
     "0ebd622aa12fd144",
     "a63817a2dc533c9d",
-    "b3ebf0c38c4e4b01"
+    "b3ebf0c38c4e4b01",
+    "eed9beb2087b76ab"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -81,7 +82,8 @@
     "Ashiana Housing to invest close to ₹560 crore in housing project in Jaipur; to launch first phase in June | Real Estate News",
     "Premium Homes Gain Ground As Jaipur's Housing Market Evolves",
     "Jaipur's draft master plan 2047 lacks central government's guidelines: Experts",
-    "Jaipur on High Alert: Internet Shut, 3,000 Police Deployed as JDA Demolishes Religious Structures for Road Widening"
+    "Jaipur on High Alert: Internet Shut, 3,000 Police Deployed as JDA Demolishes Religious Structures for Road Widening",
+    "Accor Brings TRIBE Hotels to India with Jaipur Property"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -104,7 +106,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "edu:locality",
     "news",
     "news",
@@ -114,15 +115,16 @@
     "edu:myth_buster",
     "news",
     "news",
-    "poll"
+    "poll",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
     "2026-12-19": 12,
     "2026-12-20": 12,
     "2026-12-21": 8,
-    "2026-12-22": 11
+    "2026-12-22": 12
   }
 }
