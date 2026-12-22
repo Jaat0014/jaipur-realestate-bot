@@ -96,14 +96,13 @@
     "myth_high_fdi_or_guaranteed_return"
   ],
   "recent_poll_ids": [
-    "poll_jaipur_corridor_watch",
     "poll_gpa_validity",
     "poll_next_topic_vote",
     "poll_carpet_vs_super",
-    "poll_90b_meaning"
+    "poll_90b_meaning",
+    "poll_jaipur_corridor_watch"
   ],
   "recent_post_types": [
-    "poll",
     "news",
     "news",
     "edu:locality",
@@ -114,15 +113,16 @@
     "news",
     "edu:myth_buster",
     "news",
-    "news"
+    "news",
+    "poll"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
     "2026-12-19": 12,
     "2026-12-20": 12,
     "2026-12-21": 8,
-    "2026-12-22": 10
+    "2026-12-22": 11
   }
 }
