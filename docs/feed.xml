@@ -5,7 +5,21 @@
     <link>https://example.github.io/jaipur-realestate-bot/</link>
     <description>Automated educational &amp; news updates on Jaipur real estate (English, Hindi &amp; Hinglish).</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:41:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:06:51 +0000</lastBuildDate>
+    <item>
+      <title>Quick Quiz: Does an unregistered notarized agreement alone transfer legal ownership of a plot?</title>
+      <description>क्विज: क्या केवल नोटरी एग्रीमेंट से प्लॉट का कानूनी मालिकाना हक ट्रांसफर हो जाता है?
+
+A) हां, हमेशा
+B) नहीं, पंजीकृत सेल डीड (रजिस्ट्री) जरूरी है
+C) सिर्फ 100 गज से छोटे प्लॉट में
+D) सिर्फ दो गवाह होने पर
+
+अपना उत्तर A/B/C/D कमेंट करें! #JaipurRealEstate</description>
+      <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-05976d7b7bebefbd</link>
+      <guid isPermaLink="false">jaipur-re-05976d7b7bebefbd</guid>
+      <pubDate>Wed, 23 Dec 2026 08:06:51 +0000</pubDate>
+    </item>
     <item>
       <title>Jaipur Land Fraud Probe: Seven Accused of Using Forged Lease Deeds to Grab Prime Plots</title>
       <description>Jaipur Real Estate Update: Jaipur Land Fraud Probe: Seven Accused of Using Forged Lease Deeds to Grab Prime Plots
@@ -427,16 +441,6 @@ D) सीकर रोड / रिंग रोड बेल्ट
       <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-42b7e05889668338</link>
       <guid isPermaLink="false">jaipur-re-42b7e05889668338</guid>
       <pubDate>Sat, 19 Dec 2026 15:38:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>UP looks up land records after Rajasthan stakes claim to Jaipur State legacy in Kashi</title>
-      <description>Jaipur Real Estate Update: UP looks up land records after Rajasthan stakes claim to Jaipur State legacy in Kashi
-
-(Source: The Times of India)
-#JaipurRealEstate</description>
-      <link>https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU2RPQ1NnZ3NPNVlUcnRzaDEybXpSc2oxeURRYm1rYXNfVHhnRjlkVVlpMV85MXdFUlFjSVQtOWp3WHJOLU4wRlFWdnljaGw0bmFVRlcwaW5zcHFIRk5mUjc2dUI2eHh1SEdFWm00eV9PSWN3YlZVVnBCOGMyaXJNUnhYNHRTblZWNjdWMzRwNFRtMzJRVldwNE95Z0Vtd3NnZTJVSmxmN1R1QjZneTNPRGp5d3p6YW5QTGxTWk1zcktfd1h0ZFhiNzNIMXhGV25TbEg4MXlGVnRPQTdtOFdBMkM2T3FjOXIzeUdRdF9VRmU1MFnSAfgBQVVfeXFMUFBDS0ktYXFxR2g0TTRBVkhQa2ppWTFlbDNMWDA1M1dGMVE1WDJFbnJkUkZpbHJUdDBCdlJ4bVFYaGpjWHA0VzAtMUZGamgxX0NwTVpCRmllN0pfb0NWdnl1cVY1bENfWS0tb2djRGFQdFhNVDJzZlFjLWlRcmpLdjR4VjBDbTVOTDh6ajUxQ203ZDZiNTZNeDhBWjJXYnVyTlNDV0IwekRxZzFuUEFRMGQtOTA0UVYxZ1lIUXZrZHRzVk50Nkg2aV9XOC1xODl0Ym8xU3luVWdyU2xGSWNCLTdmUnJyYzZST01FaGg2ZjB2OXRHOVl5Ykg?oc=5</link>
-      <guid isPermaLink="false">jaipur-re-1726d49c69e13dc2</guid>
-      <pubDate>Sat, 19 Dec 2026 15:06:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
