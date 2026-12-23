@@ -44,7 +44,8 @@
     "78816130c1a589cf",
     "494197a581315fd9",
     "a4b2f2755b915c0b",
-    "77ff9054b6e96d57"
+    "77ff9054b6e96d57",
+    "d18bca23a888af82"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -91,7 +92,8 @@
     "ITAT Jaipur Deletes ₹11 Lakh Section 271D Penalty on Cash Property Sale",
     "Jaipur development body unveils five land pooling schemes",
     "Jaipur Land Fraud Probe: Seven Accused of Using Forged Lease Deeds to Grab Prime Plots",
-    "Criminal’s property worth Rs 2cr razed in Jaipur"
+    "Criminal’s property worth Rs 2cr razed in Jaipur",
+    "How Jaipur’s Green Expressway Could Reshape Property, Business and Investment Opportunities"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -114,7 +116,6 @@
     "poll_gpa_validity"
   ],
   "recent_post_types": [
-    "news",
     "edu:myth_buster",
     "news",
     "news",
@@ -125,9 +126,10 @@
     "news",
     "news",
     "poll",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -135,6 +137,6 @@
     "2026-12-20": 12,
     "2026-12-21": 8,
     "2026-12-22": 12,
-    "2026-12-23": 6
+    "2026-12-23": 7
   }
 }
