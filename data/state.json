@@ -49,7 +49,8 @@
     "30cf918acd8fe192",
     "ddca5d6a1782958c",
     "93575c2890a49a44",
-    "295102e585855008"
+    "295102e585855008",
+    "b54002d4f452be98"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -101,7 +102,8 @@
     "Real estate prices in Tier 2 cities: Jaipur records highest growth in property prices at 65% | Real Estate News",
     "Jaipur: Commercial real estate platform Property Share launches pre-leased Grade A warehouse, aims to...",
     "IHCL signs Gateway property in Jaipur",
-    "Avika Colonizers and Developers Redefining Luxury Living in Jaipur with New Age Gated Townships"
+    "Avika Colonizers and Developers Redefining Luxury Living in Jaipur with New Age Gated Townships",
+    "Tier 2, 3 cities account for 44% of land acquisitions, Lucknow, Jaipur lead"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -127,7 +129,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "poll",
     "news",
     "news",
@@ -137,9 +138,10 @@
     "poll",
     "news",
     "news",
-    "edu:glossary"
+    "edu:glossary",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -148,6 +150,6 @@
     "2026-12-21": 8,
     "2026-12-22": 12,
     "2026-12-23": 12,
-    "2026-12-24": 2
+    "2026-12-24": 3
   }
 }
