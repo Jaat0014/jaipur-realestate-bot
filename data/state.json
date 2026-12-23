@@ -106,7 +106,8 @@
     "plot_vs_apartment_jaipur",
     "tonk_road_sitapura_profile",
     "myth_high_fdi_or_guaranteed_return",
-    "jda_master_plan_zoning"
+    "jda_master_plan_zoning",
+    "carpet_loading_calculation_tip"
   ],
   "recent_poll_ids": [
     "poll_next_topic_vote",
@@ -116,7 +117,6 @@
     "poll_gpa_validity"
   ],
   "recent_post_types": [
-    "edu:myth_buster",
     "news",
     "news",
     "poll",
@@ -127,9 +127,10 @@
     "news",
     "poll",
     "news",
-    "news"
+    "news",
+    "edu:buyer_guide"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -137,6 +138,6 @@
     "2026-12-20": 12,
     "2026-12-21": 8,
     "2026-12-22": 12,
-    "2026-12-23": 7
+    "2026-12-23": 8
   }
 }
