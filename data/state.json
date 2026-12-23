@@ -47,7 +47,8 @@
     "77ff9054b6e96d57",
     "d18bca23a888af82",
     "30cf918acd8fe192",
-    "ddca5d6a1782958c"
+    "ddca5d6a1782958c",
+    "93575c2890a49a44"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -97,7 +98,8 @@
     "Criminal’s property worth Rs 2cr razed in Jaipur",
     "How Jaipur’s Green Expressway Could Reshape Property, Business and Investment Opportunities",
     "Real estate prices in Tier 2 cities: Jaipur records highest growth in property prices at 65% | Real Estate News",
-    "Jaipur: Commercial real estate platform Property Share launches pre-leased Grade A warehouse, aims to..."
+    "Jaipur: Commercial real estate platform Property Share launches pre-leased Grade A warehouse, aims to...",
+    "IHCL signs Gateway property in Jaipur"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -122,7 +124,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "edu:rules",
     "news",
     "news",
@@ -132,9 +133,10 @@
     "edu:buyer_guide",
     "news",
     "news",
-    "poll"
+    "poll",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -142,6 +144,6 @@
     "2026-12-20": 12,
     "2026-12-21": 8,
     "2026-12-22": 12,
-    "2026-12-23": 11
+    "2026-12-23": 12
   }
 }
