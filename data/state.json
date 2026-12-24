@@ -124,7 +124,8 @@
     "myth_high_fdi_or_guaranteed_return",
     "jda_master_plan_zoning",
     "carpet_loading_calculation_tip",
-    "mutation_namantaran_explained"
+    "mutation_namantaran_explained",
+    "section_90a_90b_rajasthan"
   ],
   "recent_poll_ids": [
     "poll_90b_meaning",
@@ -134,7 +135,6 @@
     "poll_carpet_vs_super"
   ],
   "recent_post_types": [
-    "edu:buyer_guide",
     "news",
     "news",
     "poll",
@@ -145,9 +145,10 @@
     "news",
     "poll",
     "news",
-    "news"
+    "news",
+    "edu:rules"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -156,6 +157,6 @@
     "2026-12-21": 8,
     "2026-12-22": 12,
     "2026-12-23": 12,
-    "2026-12-24": 7
+    "2026-12-24": 8
   }
 }
