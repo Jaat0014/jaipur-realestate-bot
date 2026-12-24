@@ -51,7 +51,8 @@
     "93575c2890a49a44",
     "295102e585855008",
     "b54002d4f452be98",
-    "fb94254f52ae5c64"
+    "fb94254f52ae5c64",
+    "12868251c783dd58"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -105,7 +106,8 @@
     "IHCL signs Gateway property in Jaipur",
     "Avika Colonizers and Developers Redefining Luxury Living in Jaipur with New Age Gated Townships",
     "Tier 2, 3 cities account for 44% of land acquisitions, Lucknow, Jaipur lead",
-    "FIR lodged in AI-forged JDA patta case"
+    "FIR lodged in AI-forged JDA patta case",
+    "Jaipur Development Authority To Launch Two Residential Plot Schemes In December"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -131,7 +133,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "edu:buyer_guide",
     "news",
     "news",
@@ -141,9 +142,10 @@
     "edu:glossary",
     "news",
     "news",
-    "poll"
+    "poll",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -152,6 +154,6 @@
     "2026-12-21": 8,
     "2026-12-22": 12,
     "2026-12-23": 12,
-    "2026-12-24": 5
+    "2026-12-24": 6
   }
 }
