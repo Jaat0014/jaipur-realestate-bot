@@ -53,7 +53,8 @@
     "b54002d4f452be98",
     "fb94254f52ae5c64",
     "12868251c783dd58",
-    "fe60f76326eefbde"
+    "fe60f76326eefbde",
+    "39f53ee599c6ac9e"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -109,7 +110,8 @@
     "Tier 2, 3 cities account for 44% of land acquisitions, Lucknow, Jaipur lead",
     "FIR lodged in AI-forged JDA patta case",
     "Jaipur Development Authority To Launch Two Residential Plot Schemes In December",
-    "Jaipur Development Authority to launch new housing and commercial schemes"
+    "Jaipur Development Authority to launch new housing and commercial schemes",
+    "AI-forged JDA lease used to register prime govt plot"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -136,7 +138,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "poll",
     "news",
     "news",
@@ -146,9 +147,10 @@
     "poll",
     "news",
     "news",
-    "edu:rules"
+    "edu:rules",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -157,6 +159,6 @@
     "2026-12-21": 8,
     "2026-12-22": 12,
     "2026-12-23": 12,
-    "2026-12-24": 8
+    "2026-12-24": 9
   }
 }
