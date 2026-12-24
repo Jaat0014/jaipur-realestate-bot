@@ -123,14 +123,13 @@
     "mutation_namantaran_explained"
   ],
   "recent_poll_ids": [
-    "poll_carpet_vs_super",
     "poll_90b_meaning",
     "poll_jaipur_corridor_watch",
     "poll_gpa_validity",
-    "poll_next_topic_vote"
+    "poll_next_topic_vote",
+    "poll_carpet_vs_super"
   ],
   "recent_post_types": [
-    "poll",
     "news",
     "news",
     "edu:buyer_guide",
@@ -141,9 +140,10 @@
     "news",
     "edu:glossary",
     "news",
-    "news"
+    "news",
+    "poll"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -152,6 +152,6 @@
     "2026-12-21": 8,
     "2026-12-22": 12,
     "2026-12-23": 12,
-    "2026-12-24": 4
+    "2026-12-24": 5
   }
 }
