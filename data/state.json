@@ -55,7 +55,8 @@
     "12868251c783dd58",
     "fe60f76326eefbde",
     "39f53ee599c6ac9e",
-    "7e88126b3c74b73a"
+    "7e88126b3c74b73a",
+    "3336402228f01b7a"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -113,7 +114,8 @@
     "Jaipur Development Authority To Launch Two Residential Plot Schemes In December",
     "Jaipur Development Authority to launch new housing and commercial schemes",
     "AI-forged JDA lease used to register prime govt plot",
-    "After HC order on illegal colonies in Jaipur, residents, developers seek JDA action"
+    "After HC order on illegal colonies in Jaipur, residents, developers seek JDA action",
+    "ITC Hotels signs property in Jaipur"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -140,7 +142,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "edu:glossary",
     "news",
     "news",
@@ -150,9 +151,10 @@
     "edu:rules",
     "news",
     "news",
-    "poll"
+    "poll",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -161,6 +163,6 @@
     "2026-12-21": 8,
     "2026-12-22": 12,
     "2026-12-23": 12,
-    "2026-12-24": 11
+    "2026-12-24": 12
   }
 }
