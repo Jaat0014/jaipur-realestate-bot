@@ -133,7 +133,8 @@
     "jda_master_plan_zoning",
     "carpet_loading_calculation_tip",
     "mutation_namantaran_explained",
-    "section_90a_90b_rajasthan"
+    "section_90a_90b_rajasthan",
+    "dlc_rate_jaipur_explained"
   ],
   "recent_poll_ids": [
     "poll_jaipur_corridor_watch",
@@ -143,7 +144,6 @@
     "poll_90b_meaning"
   ],
   "recent_post_types": [
-    "edu:glossary",
     "news",
     "news",
     "poll",
@@ -154,9 +154,10 @@
     "news",
     "poll",
     "news",
-    "news"
+    "news",
+    "edu:glossary"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -166,6 +167,6 @@
     "2026-12-22": 12,
     "2026-12-23": 12,
     "2026-12-24": 12,
-    "2026-12-25": 1
+    "2026-12-25": 2
   }
 }
