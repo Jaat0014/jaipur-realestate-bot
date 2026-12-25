@@ -64,7 +64,8 @@
     "a9c2b734a712898b",
     "cc5805eebaa0c291",
     "61b8759cded5c17b",
-    "6bf225893668f8f3"
+    "6bf225893668f8f3",
+    "a6268178efe6d0a2"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -131,7 +132,8 @@
     "Looking to Build a Home JDA Opens More Residential Plots for Direct Buyers",
     "Before the IAS list, JDA plot thickens",
     "JDA to launch residential schemes in Dec on BJP govt’s anniv",
-    "SC raps Jaipur civic body over commercial use of residential land, demands report"
+    "SC raps Jaipur civic body over commercial use of residential land, demands report",
+    "JDA turns to direct plot auctions to boost revenue"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -159,7 +161,6 @@
     "poll_gpa_validity"
   ],
   "recent_post_types": [
-    "news",
     "edu:glossary",
     "news",
     "news",
@@ -170,9 +171,10 @@
     "news",
     "news",
     "poll",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -182,6 +184,7 @@
     "2026-12-22": 12,
     "2026-12-23": 12,
     "2026-12-24": 12,
-    "2026-12-25": 12
+    "2026-12-25": 12,
+    "2026-12-26": 1
   }
 }
