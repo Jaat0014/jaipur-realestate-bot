@@ -62,7 +62,8 @@
     "3dff4261fc565de3",
     "e4e41e57da3be790",
     "a9c2b734a712898b",
-    "cc5805eebaa0c291"
+    "cc5805eebaa0c291",
+    "61b8759cded5c17b"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -127,7 +128,8 @@
     "Rajasthan: Court issues arrest warrants against JDA commissioner, deputy commissioner",
     "Indore to Jaipur: What's drawing property developers to these smaller cities?",
     "Looking to Build a Home JDA Opens More Residential Plots for Direct Buyers",
-    "Before the IAS list, JDA plot thickens"
+    "Before the IAS list, JDA plot thickens",
+    "JDA to launch residential schemes in Dec on BJP govt’s anniv"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -155,7 +157,6 @@
     "poll_jaipur_corridor_watch"
   ],
   "recent_post_types": [
-    "news",
     "poll",
     "news",
     "news",
@@ -166,9 +167,10 @@
     "news",
     "news",
     "edu:glossary",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -178,6 +180,6 @@
     "2026-12-22": 12,
     "2026-12-23": 12,
     "2026-12-24": 12,
-    "2026-12-25": 9
+    "2026-12-25": 10
   }
 }
