@@ -151,7 +151,8 @@
     "mutation_namantaran_explained",
     "section_90a_90b_rajasthan",
     "dlc_rate_jaipur_explained",
-    "fsi_far_setback_explained"
+    "fsi_far_setback_explained",
+    "jagatpura_corridor_profile"
   ],
   "recent_poll_ids": [
     "poll_next_topic_vote",
@@ -161,7 +162,6 @@
     "poll_gpa_validity"
   ],
   "recent_post_types": [
-    "edu:glossary",
     "news",
     "news",
     "poll",
@@ -172,9 +172,10 @@
     "news",
     "poll",
     "news",
-    "news"
+    "news",
+    "edu:locality"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -185,6 +186,6 @@
     "2026-12-23": 12,
     "2026-12-24": 12,
     "2026-12-25": 12,
-    "2026-12-26": 1
+    "2026-12-26": 2
   }
 }
