@@ -59,7 +59,8 @@
     "3336402228f01b7a",
     "46071cef56110425",
     "fe75122746721212",
-    "3dff4261fc565de3"
+    "3dff4261fc565de3",
+    "e4e41e57da3be790"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -121,7 +122,8 @@
     "ITC Hotels signs property in Jaipur",
     "Jaipur Development Authority Unveils Five Land Pooling Schemes",
     "AI-generated signatures and fake lease: Jaipur police probe Rs 10-crore land fraud",
-    "Rajasthan: Court issues arrest warrants against JDA commissioner, deputy commissioner"
+    "Rajasthan: Court issues arrest warrants against JDA commissioner, deputy commissioner",
+    "Indore to Jaipur: What's drawing property developers to these smaller cities?"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -149,7 +151,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "edu:rules",
     "news",
     "news",
@@ -159,9 +160,10 @@
     "edu:glossary",
     "news",
     "news",
-    "poll"
+    "poll",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -171,6 +173,6 @@
     "2026-12-22": 12,
     "2026-12-23": 12,
     "2026-12-24": 12,
-    "2026-12-25": 5
+    "2026-12-25": 6
   }
 }
