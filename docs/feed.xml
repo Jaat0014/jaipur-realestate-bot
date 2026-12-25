@@ -5,7 +5,21 @@
     <link>https://example.github.io/jaipur-realestate-bot/</link>
     <description>Automated educational &amp; news updates on Jaipur real estate (English, Hindi &amp; Hinglish).</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 25 Dec 2026 15:42:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:43:51 +0000</lastBuildDate>
+    <item>
+      <title>Quick Quiz: Does an unregistered notarized agreement alone transfer legal ownership of a plot?</title>
+      <description>क्विज: क्या केवल नोटरी एग्रीमेंट से प्लॉट का कानूनी मालिकाना हक ट्रांसफर हो जाता है?
+
+A) हां, हमेशा
+B) नहीं, पंजीकृत सेल डीड (रजिस्ट्री) जरूरी है
+C) सिर्फ 100 गज से छोटे प्लॉट में
+D) सिर्फ दो गवाह होने पर
+
+अपना उत्तर A/B/C/D कमेंट करें! #JaipurRealEstate</description>
+      <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-ebb55e76d9d14360</link>
+      <guid isPermaLink="false">jaipur-re-ebb55e76d9d14360</guid>
+      <pubDate>Fri, 25 Dec 2026 16:43:51 +0000</pubDate>
+    </item>
     <item>
       <title>JDA to launch residential schemes in Dec on BJP govt’s anniv</title>
       <description>Jaipur Real Estate Update: JDA to launch residential schemes in Dec on BJP govt’s anniv
@@ -426,16 +440,6 @@ D) सीकर रोड / रिंग रोड बेल्ट
       <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-aa15023084b759ad</link>
       <guid isPermaLink="false">jaipur-re-aa15023084b759ad</guid>
       <pubDate>Tue, 22 Dec 2026 10:03:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Premium Homes Gain Ground As Jaipur's Housing Market Evolves</title>
-      <description>Jaipur Real Estate Update: Premium Homes Gain Ground As Jaipur's Housing Market Evolves
-
-(Source: NDTV)
-#JaipurRealEstate</description>
-      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxNaDVobGNUaTI0cXpPdEZjZVEzUHQ2c00yOHpOUjN6RjNvMnFWRVdBZnVzYXpEbm0yQ2FUM1BlS3FpdjhRUDdudUpXbUNpYzhXSVlfTFBkRS1KXzNSVnhhajBCY1drdGhNOUdsZG9WUmdHRThPbU1jZTZUNnZNckFzM0J4UW9idW5BS1YtS25QV2tVbFlaY0VGSXE0WnIxLTZXdkFFUzdn0gGuAUFVX3lxTE4wbVFiTnJMUW5fRk5GR3dUSlBYWUFvWXVJRXZNZkgxbGx1VlFsZlVyY0x6a25uUzVBUE9RNDNSM3dvbWYxU3doeHJQTndsbnBUMTkwbzAteWI2bnI5RkhQU2NFNlBMWWZfak1CVjJPTExZNUNkTXNYUlFOSUg4ejJkMGFfSXhNSEh4TjhWbjc3c3l4TW5KWGJoWVd6bmF4NlpMaUp0Zy1hcXBWVVc2UQ?oc=5</link>
-      <guid isPermaLink="false">jaipur-re-b2735b5c2a1b9300</guid>
-      <pubDate>Tue, 22 Dec 2026 08:17:20 +0000</pubDate>
     </item>
   </channel>
 </rss>
