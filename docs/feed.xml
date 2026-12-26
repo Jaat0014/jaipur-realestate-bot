@@ -5,7 +5,21 @@
     <link>https://example.github.io/jaipur-realestate-bot/</link>
     <description>Automated educational &amp; news updates on Jaipur real estate (English, Hindi &amp; Hinglish).</description>
     <language>en-in</language>
-    <lastBuildDate>Sat, 26 Dec 2026 14:53:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:48:30 +0000</lastBuildDate>
+    <item>
+      <title>Quick Quiz: Under RERA rules, which area metric represents the actual usable space inside your walls</title>
+      <description>क्विज: RERA नियमों के तहत दीवारों के अंदर की वास्तविक उपयोग योग्य जगह को क्या कहते हैं?
+
+A) सुपर बिल्ट-अप एरिया
+B) कार्पेट एरिया
+C) FAR एरिया
+D) सेटबैक एरिया
+
+अपना उत्तर A/B/C/D कमेंट करें! #JaipurRealEstate</description>
+      <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-ca0584737c867fd7</link>
+      <guid isPermaLink="false">jaipur-re-ca0584737c867fd7</guid>
+      <pubDate>Sat, 26 Dec 2026 15:48:30 +0000</pubDate>
+    </item>
     <item>
       <title>JDA’s residential plot auctions to boost revenue</title>
       <description>Jaipur Real Estate Update: JDA’s residential plot auctions to boost revenue
@@ -426,16 +440,6 @@ D) अलग-अलग इलाकों की सुविधा गाइड
       <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-d01009964e0812fd</link>
       <guid isPermaLink="false">jaipur-re-d01009964e0812fd</guid>
       <pubDate>Wed, 23 Dec 2026 12:43:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Jaipur’s Green Expressway Could Reshape Property, Business and Investment Opportunities</title>
-      <description>Jaipur Real Estate Update: How Jaipur’s Green Expressway Could Reshape Property, Business and Investment Opportunities
-
-(Source: Realty Plus Magazine)
-#JaipurRealEstate</description>
-      <link>https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTEFWUmxpNHdGd1pzM3VsZkRrMU9ROFQwaTdmTlpLUF9BeGxjZWhfUDRHamVYUG9sanZkeU5NTmVXanpRQTJqbzB0QUJSWGJidTduUS1wNWQwZFBhLTF6dW1DNHIzTm5kRDdLZUxFUlJiTHNLa1phNno4YVFjRXZzS3o0X05XMWpXeHIxVkQxeHZsT0R0TUNUUXVVSGFTblduNE1VMnhvWjU0SE1paWlWTEpvMnhSN1pqcVJGenVmUFpyQ2o3ZGM2UEdEUERHTjEyc3lPQ3RGX24?oc=5</link>
-      <guid isPermaLink="false">jaipur-re-c745f9af453f4ce7</guid>
-      <pubDate>Wed, 23 Dec 2026 11:43:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
