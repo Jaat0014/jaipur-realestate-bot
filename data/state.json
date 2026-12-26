@@ -73,7 +73,8 @@
     "860820cf2ad24a2c",
     "92cbdd5bee018dd3",
     "66ea70a9d66d0288",
-    "b50c01effe152de4"
+    "b50c01effe152de4",
+    "f6e011ab0f76d8c7"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -149,7 +150,8 @@
     "HC junks JDA plea, orders land allotment to pvt firm",
     "JDA’s residential plot auctions to boost revenue",
     "Jaipur Development Authority launches 3 new housing schemes: 14,000 applications arrive for 756 plots; chec...",
-    "Rajasthan HC provides relief to plot owner after Jaipur Development Authority fails to provide promised faci.."
+    "Rajasthan HC provides relief to plot owner after Jaipur Development Authority fails to provide promised faci..",
+    "Rajasthan HC provides relief to plot owner after Jaipur Development Authority fails to provide promised facilities"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -181,7 +183,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "poll",
     "news",
     "news",
@@ -191,9 +192,10 @@
     "poll",
     "news",
     "news",
-    "edu:locality"
+    "edu:locality",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -205,6 +207,6 @@
     "2026-12-24": 12,
     "2026-12-25": 12,
     "2026-12-26": 12,
-    "2026-12-27": 2
+    "2026-12-27": 3
   }
 }
