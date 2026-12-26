@@ -5,7 +5,21 @@
     <link>https://example.github.io/jaipur-realestate-bot/</link>
     <description>Automated educational &amp; news updates on Jaipur real estate (English, Hindi &amp; Hinglish).</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:36:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:59:31 +0000</lastBuildDate>
+    <item>
+      <title>What Jaipur real estate educational topic should we cover in more detail next?</title>
+      <description>आप आगे जयपुर रियल एस्टेट के किस विषय पर विस्तार से जानकारी चाहते हैं?
+
+A) JDA, सोसायटी और RHB नियमों में अंतर
+B) जयपुर मेट्रो और रिंग रोड अपडेट्स
+C) प्रॉपर्टी डॉक्यूमेंट जांच चेकलिस्ट
+D) अलग-अलग इलाकों की सुविधा गाइड
+
+अपना उत्तर A/B/C/D कमेंट करें! #JaipurRealEstate</description>
+      <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-57651d258e406b3d</link>
+      <guid isPermaLink="false">jaipur-re-57651d258e406b3d</guid>
+      <pubDate>Sat, 26 Dec 2026 07:59:31 +0000</pubDate>
+    </item>
     <item>
       <title>JDA plans its first 10-storey residential tower for govt staff in Jaipur</title>
       <description>Jaipur Real Estate Update: JDA plans its first 10-storey residential tower for govt staff in Jaipur
@@ -426,16 +440,6 @@ D) सिर्फ दो गवाह होने पर
       <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-015d41471f58e5dc</link>
       <guid isPermaLink="false">jaipur-re-015d41471f58e5dc</guid>
       <pubDate>Tue, 22 Dec 2026 20:09:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>ITAT Jaipur Deletes ₹11 Lakh Section 271D Penalty on Cash Property Sale</title>
-      <description>Jaipur Real Estate Update: ITAT Jaipur Deletes ₹11 Lakh Section 271D Penalty on Cash Property Sale
-
-(Source: TaxGuru)
-#JaipurRealEstate</description>
-      <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUlk4SHVnS0sza0UzcEI0VllTOWdVY0w4RW5zemoycWdyX3gwNjRuMW1STEU5dF94STVnSy12WUI0VXNkR3Q0YXpKZGZib1lGTkVhcWpkYTY0VmtUTzVPaEFNWlFhbXZpTF9FRE5MZVNfNVBQZEZfT3p4bnVWalZYNWpwRDhvNHZuUFh1NjRXMGw1OHpVcGdEb1lwd1VlM21UUVdQVkRNRVY?oc=5</link>
-      <guid isPermaLink="false">jaipur-re-0dc7ca306070167b</guid>
-      <pubDate>Tue, 22 Dec 2026 19:31:24 +0000</pubDate>
     </item>
   </channel>
 </rss>
