@@ -68,7 +68,8 @@
     "a6268178efe6d0a2",
     "abf41e89dadda0fb",
     "9e970731933f464b",
-    "022396289d432ea2"
+    "022396289d432ea2",
+    "5ba4f54d3ab6a334"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -139,7 +140,8 @@
     "JDA turns to direct plot auctions to boost revenue",
     "Rajasthan Chief Secy V Srinivas inspects JDA's urban service camp, reviews citizen service arrangements",
     "JDA plans its first 10-storey residential tower for govt staff in Jaipur",
-    "JDA’s setback rule slows residential-to-commercial conversions"
+    "JDA’s setback rule slows residential-to-commercial conversions",
+    "JDA gives final notice to plot allottees"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -168,7 +170,6 @@
     "poll_next_topic_vote"
   ],
   "recent_post_types": [
-    "news",
     "edu:glossary",
     "news",
     "news",
@@ -179,9 +180,10 @@
     "news",
     "news",
     "poll",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -192,6 +194,6 @@
     "2026-12-23": 12,
     "2026-12-24": 12,
     "2026-12-25": 12,
-    "2026-12-26": 6
+    "2026-12-26": 7
   }
 }
