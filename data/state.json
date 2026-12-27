@@ -78,7 +78,8 @@
     "9dc815e55a12ff19",
     "4df720685d460e63",
     "fa8bfd04e5b07ed7",
-    "c7eb9c88d04b927f"
+    "c7eb9c88d04b927f",
+    "36e43513cb9994c2"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -159,7 +160,8 @@
     "Fake lease issued for land worth crores in Jaipur: Signed by 3 officials; irregularities found in records o...",
     "Jaipur housing rush over 50,000 applications for 756 JDA plots: Three residential schemes allotment on July...",
     "Jaipur Development Authority to launch housing scheme near Muhana",
-    "JDA to launch four housing schemes on August 15"
+    "JDA to launch four housing schemes on August 15",
+    "Jaipur development authority seals 14 buildings of housing society falling under ecological zone"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -191,7 +193,6 @@
     "poll_90b_meaning"
   ],
   "recent_post_types": [
-    "news",
     "poll",
     "news",
     "news",
@@ -202,9 +203,10 @@
     "news",
     "news",
     "edu:locality",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -216,6 +218,6 @@
     "2026-12-24": 12,
     "2026-12-25": 12,
     "2026-12-26": 12,
-    "2026-12-27": 9
+    "2026-12-27": 10
   }
 }
