@@ -178,7 +178,8 @@
     "fsi_far_setback_explained",
     "jagatpura_corridor_profile",
     "stamp_duty_women_concession_rajasthan",
-    "vaishali_nagar_profile"
+    "vaishali_nagar_profile",
+    "ajmer_road_corridor_profile"
   ],
   "recent_poll_ids": [
     "poll_jaipur_corridor_watch",
@@ -188,7 +189,6 @@
     "poll_90b_meaning"
   ],
   "recent_post_types": [
-    "edu:rules",
     "news",
     "news",
     "poll",
@@ -199,9 +199,10 @@
     "news",
     "poll",
     "news",
-    "news"
+    "news",
+    "edu:locality"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -213,6 +214,6 @@
     "2026-12-24": 12,
     "2026-12-25": 12,
     "2026-12-26": 12,
-    "2026-12-27": 7
+    "2026-12-27": 8
   }
 }
