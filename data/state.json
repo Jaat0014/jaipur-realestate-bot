@@ -80,7 +80,8 @@
     "fa8bfd04e5b07ed7",
     "c7eb9c88d04b927f",
     "36e43513cb9994c2",
-    "58dd22416bebc971"
+    "58dd22416bebc971",
+    "94479af7d8c21450"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -163,7 +164,8 @@
     "Jaipur Development Authority to launch housing scheme near Muhana",
     "JDA to launch four housing schemes on August 15",
     "Jaipur development authority seals 14 buildings of housing society falling under ecological zone",
-    "Jaipur Housing: JDA announces new housing schemes in Jhotwara, Bassi, and Daulatpura"
+    "Jaipur Housing: JDA announces new housing schemes in Jhotwara, Bassi, and Daulatpura",
+    "Jolt for plot owners as Jaipur Development Authority hikes regularisation charges for Prithvi Raj Nagar"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -195,7 +197,6 @@
     "poll_jaipur_corridor_watch"
   ],
   "recent_post_types": [
-    "news",
     "edu:locality",
     "news",
     "news",
@@ -206,9 +207,10 @@
     "news",
     "news",
     "poll",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -220,6 +222,7 @@
     "2026-12-24": 12,
     "2026-12-25": 12,
     "2026-12-26": 12,
-    "2026-12-27": 12
+    "2026-12-27": 12,
+    "2026-12-28": 1
   }
 }
