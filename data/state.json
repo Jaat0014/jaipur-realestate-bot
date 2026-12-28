@@ -85,7 +85,8 @@
     "4ea71c505507f14d",
     "95c812656f6cf2d5",
     "b501faa13f348a53",
-    "8166a871907f12d7"
+    "8166a871907f12d7",
+    "c4eaeb7baddb055b"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -173,7 +174,8 @@
     "3 JDA housing schemes to be launched in Daulatpura, Chaksu, Bassi near Jaipur on May 12",
     "Jaipur Development Authority Approves Infrastructure Projects Worth Over ₹575 Crore",
     "Ninder farmers begin unique stir to oppose Jaipur Development Authority land grab",
-    "Wyndham Grand Jaipur Amer Gets RERA Approval as India’s First Approved Resort Project"
+    "Wyndham Grand Jaipur Amer Gets RERA Approval as India’s First Approved Resort Project",
+    "JDA to replan Amrit Kunj-II housing scheme"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -207,7 +209,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "poll",
     "news",
     "news",
@@ -217,9 +218,10 @@
     "poll",
     "news",
     "news",
-    "edu:rules"
+    "edu:rules",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -232,6 +234,7 @@
     "2026-12-25": 12,
     "2026-12-26": 12,
     "2026-12-27": 12,
-    "2026-12-28": 8
+    "2026-12-28": 8,
+    "2026-12-29": 1
   }
 }
