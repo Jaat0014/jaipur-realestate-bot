@@ -87,7 +87,8 @@
     "b501faa13f348a53",
     "8166a871907f12d7",
     "c4eaeb7baddb055b",
-    "0bfd7d7f76d1aed3"
+    "0bfd7d7f76d1aed3",
+    "9e647312520a04e7"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -177,7 +178,8 @@
     "Ninder farmers begin unique stir to oppose Jaipur Development Authority land grab",
     "Wyndham Grand Jaipur Amer Gets RERA Approval as India’s First Approved Resort Project",
     "JDA to replan Amrit Kunj-II housing scheme",
-    "Jaipur firm seeks vigilance probe over illegal activity on land surrendered under Section 90-B"
+    "Jaipur firm seeks vigilance probe over illegal activity on land surrendered under Section 90-B",
+    "JDA plans plot launches at Bhojpur and Manpura Tilawala for anniversary period — Jaipur"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -211,7 +213,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "edu:locality",
     "news",
     "news",
@@ -221,9 +222,10 @@
     "edu:rules",
     "news",
     "news",
-    "poll"
+    "poll",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -237,6 +239,6 @@
     "2026-12-26": 12,
     "2026-12-27": 12,
     "2026-12-28": 8,
-    "2026-12-29": 3
+    "2026-12-29": 4
   }
 }
