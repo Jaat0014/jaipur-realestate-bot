@@ -83,7 +83,8 @@
     "58dd22416bebc971",
     "94479af7d8c21450",
     "4ea71c505507f14d",
-    "95c812656f6cf2d5"
+    "95c812656f6cf2d5",
+    "b501faa13f348a53"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -169,7 +170,8 @@
     "Jaipur Housing: JDA announces new housing schemes in Jhotwara, Bassi, and Daulatpura",
     "Jolt for plot owners as Jaipur Development Authority hikes regularisation charges for Prithvi Raj Nagar",
     "3 JDA housing schemes to be launched in Daulatpura, Chaksu, Bassi near Jaipur on May 12",
-    "Jaipur Development Authority Approves Infrastructure Projects Worth Over ₹575 Crore"
+    "Jaipur Development Authority Approves Infrastructure Projects Worth Over ₹575 Crore",
+    "Ninder farmers begin unique stir to oppose Jaipur Development Authority land grab"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -203,7 +205,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "edu:locality",
     "news",
     "news",
@@ -213,9 +214,10 @@
     "edu:locality",
     "news",
     "news",
-    "poll"
+    "poll",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -228,6 +230,6 @@
     "2026-12-25": 12,
     "2026-12-26": 12,
     "2026-12-27": 12,
-    "2026-12-28": 5
+    "2026-12-28": 6
   }
 }
