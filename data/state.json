@@ -212,14 +212,13 @@
     "myth_agreement_to_sell_ownership"
   ],
   "recent_poll_ids": [
-    "poll_carpet_vs_super",
     "poll_90b_meaning",
     "poll_jaipur_corridor_watch",
     "poll_gpa_validity",
-    "poll_next_topic_vote"
+    "poll_next_topic_vote",
+    "poll_carpet_vs_super"
   ],
   "recent_post_types": [
-    "poll",
     "news",
     "news",
     "edu:rules",
@@ -230,9 +229,10 @@
     "news",
     "edu:myth_buster",
     "news",
-    "news"
+    "news",
+    "poll"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -246,6 +246,6 @@
     "2026-12-26": 12,
     "2026-12-27": 12,
     "2026-12-28": 8,
-    "2026-12-29": 8
+    "2026-12-29": 9
   }
 }
