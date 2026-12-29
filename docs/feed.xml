@@ -5,7 +5,21 @@
     <link>https://example.github.io/jaipur-realestate-bot/</link>
     <description>Automated educational &amp; news updates on Jaipur real estate (English, Hindi &amp; Hinglish).</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:02:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:53:25 +0000</lastBuildDate>
+    <item>
+      <title>Quick Quiz: In Rajasthan real estate, what does Section 90A/90B relate to?</title>
+      <description>क्विज: राजस्थान रियल एस्टेट में धारा 90A/90B किससे संबंधित है?
+
+A) होम लोन ब्याज सब्सिडी
+B) कृषि भूमि का गैर-कृषि रूपांतरण
+C) सोसायटी मेंटेनेंस शुल्क
+D) प्रॉपर्टी बीमा पॉलिसी
+
+अपना उत्तर A/B/C/D कमेंट करें! #JaipurRealEstate</description>
+      <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-bad380d45ecd703a</link>
+      <guid isPermaLink="false">jaipur-re-bad380d45ecd703a</guid>
+      <pubDate>Tue, 29 Dec 2026 21:53:25 +0000</pubDate>
+    </item>
     <item>
       <title>Poor response to JDA’s three housing schemes</title>
       <description>Jaipur Real Estate Update: Poor response to JDA’s three housing schemes
@@ -426,16 +440,6 @@ D) सेटबैक एरिया
       <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-5297163a707f1713</link>
       <guid isPermaLink="false">jaipur-re-5297163a707f1713</guid>
       <pubDate>Sat, 26 Dec 2026 11:58:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>JDA gives final notice to plot allottees</title>
-      <description>Jaipur Real Estate Update: JDA gives final notice to plot allottees
-
-(Source: The Times of India)
-#JaipurRealEstate</description>
-      <link>https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2FYMXhxUFlMNWpZMTBhN210SXlLSlZOcjZ2cDJLVUQybXJzeFlYZ013SzA3b0VXcksyRURJTTlUaXBCTk9WWkRvYVo2UjhmUUotY1pwbkI5ZjlHNlVTUGJCS09oT3dDTXQ0M3FLQ01ubVFIZkFNdnhyVXBzcWIyd2hrVXVXbmxqUkxmMF9JR2ZjSkV3RjAtbng4Z21oQktaOVBIYU00Y1dtNkp1dTJNVy11SnHSAboBQVVfeXFMT3BfYm9Sb19iT2dRY1VNRHlmZmJ4cjRMQkd4UTd0TXlYWmZCWk5VWGg5bko1NjhRcGhXV0NucG5kUHlMckYxUTM3bEVhQmxrRUpqWE5MWTI0b1RLVl9TdHpIY190d0xDclM4dnBIclBFRDIxbjJnOVdiX3JzQjdneWYxbDYzZEs3SDU5cnlIYzg3QmI0WGpqeDByODdkRWxEdVRSNXk0MzJVTklGMVBYNGtOdFZPZTJ3dFZB?oc=5</link>
-      <guid isPermaLink="false">jaipur-re-5ed47932695365f4</guid>
-      <pubDate>Sat, 26 Dec 2026 11:12:09 +0000</pubDate>
     </item>
   </channel>
 </rss>
