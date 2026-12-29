@@ -90,7 +90,8 @@
     "0bfd7d7f76d1aed3",
     "9e647312520a04e7",
     "853043944c36d7fb",
-    "78642f00dd4ae7ab"
+    "78642f00dd4ae7ab",
+    "28414bd7d2b2ee42"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -183,7 +184,8 @@
     "Jaipur firm seeks vigilance probe over illegal activity on land surrendered under Section 90-B",
     "JDA plans plot launches at Bhojpur and Manpura Tilawala for anniversary period — Jaipur",
     "CM launches 3 residential schemes of JDA in Jaipur: Applications for 756 Plots to open from Dec 18, selecti...",
-    "Allot land for facility areas in 15 days: Jaipur Development Authority to builders"
+    "Allot land for facility areas in 15 days: Jaipur Development Authority to builders",
+    "Vacate community centre in Patrakar Colony: HC to JDA"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -217,7 +219,6 @@
     "poll_next_topic_vote"
   ],
   "recent_post_types": [
-    "news",
     "poll",
     "news",
     "news",
@@ -228,9 +229,10 @@
     "news",
     "news",
     "edu:myth_buster",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -244,6 +246,6 @@
     "2026-12-26": 12,
     "2026-12-27": 12,
     "2026-12-28": 8,
-    "2026-12-29": 7
+    "2026-12-29": 8
   }
 }
