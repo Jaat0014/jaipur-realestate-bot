@@ -94,7 +94,8 @@
     "28414bd7d2b2ee42",
     "9b4a019e28a0a5b1",
     "d3345c98a2713d2c",
-    "eb136c5b22085eb7"
+    "eb136c5b22085eb7",
+    "6ed7d081c9ccf4d3"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -191,7 +192,8 @@
     "Vacate community centre in Patrakar Colony: HC to JDA",
     "Housing Board takes possession of ₹2,200 crore Jaipur land: Illegal colony built on 42 bigha cleared, demol...",
     "Jaipur Development Authority's Prithvi Raj Nagar Housing Project Awaits Decision on Occupation of Land",
-    "Jaipur's new setback rule slows residential-to-commercial property conversions"
+    "Jaipur's new setback rule slows residential-to-commercial property conversions",
+    "Poor response to JDA’s three housing schemes"
   ],
   "recent_topic_ids": [
     "rera_rajasthan_check",
@@ -225,7 +227,6 @@
     "poll_carpet_vs_super"
   ],
   "recent_post_types": [
-    "news",
     "poll",
     "news",
     "news",
@@ -236,9 +237,10 @@
     "news",
     "news",
     "edu:buyer_guide",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -253,6 +255,6 @@
     "2026-12-27": 12,
     "2026-12-28": 8,
     "2026-12-29": 12,
-    "2026-12-30": 1
+    "2026-12-30": 2
   }
 }
