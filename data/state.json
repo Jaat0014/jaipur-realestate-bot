@@ -194,7 +194,6 @@
   "recent_topic_ids": [
     "rera_rajasthan_check",
     "sikar_road_vidhyadhar_profile",
-    "encumbrance_chain_of_title",
     "home_loan_sanction_vs_legal_check",
     "mansarovar_extension_overview",
     "jaipur_metro_water_civic_check",
@@ -213,7 +212,8 @@
     "ajmer_road_corridor_profile",
     "jaipur_ring_road_impact",
     "jda_patta_vs_society_patta",
-    "myth_agreement_to_sell_ownership"
+    "myth_agreement_to_sell_ownership",
+    "encumbrance_chain_of_title"
   ],
   "recent_poll_ids": [
     "poll_90b_meaning",
@@ -223,7 +223,6 @@
     "poll_carpet_vs_super"
   ],
   "recent_post_types": [
-    "edu:rules",
     "news",
     "news",
     "poll",
@@ -234,9 +233,10 @@
     "news",
     "poll",
     "news",
-    "news"
+    "news",
+    "edu:buyer_guide"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -250,6 +250,6 @@
     "2026-12-26": 12,
     "2026-12-27": 12,
     "2026-12-28": 8,
-    "2026-12-29": 11
+    "2026-12-29": 12
   }
 }
