@@ -103,7 +103,8 @@
     "510f1de0b457301f",
     "fff2aec2b8aecf2d",
     "76cfb55424bb0e95",
-    "07ecbb874e201d1a"
+    "07ecbb874e201d1a",
+    "d9df6e60167d12f0"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -209,7 +210,8 @@
     "Society pattas not enough as demolitions put JDA/JMC pattas in focus",
     "JDA to take NCRPB loan on behalf of Jaipur Metro",
     "Jaipur Development Authority (JDA) is a Governmental Authority: GST AAR Rajasthan",
-    "Rajasthan: UDH department extends construction period for JDA plots with repossession fee"
+    "Rajasthan: UDH department extends construction period for JDA plots with repossession fee",
+    "Raghvendra Singh Shekhawat Analyzes the Rapid Increase in Jaipur’s Property Prices"
   ],
   "recent_topic_ids": [
     "sikar_road_vidhyadhar_profile",
@@ -244,7 +246,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "edu:buyer_guide",
     "news",
     "news",
@@ -254,9 +255,10 @@
     "edu:buyer_guide",
     "news",
     "news",
-    "poll"
+    "poll",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-18": 12,
     "2026-12-19": 12,
@@ -271,6 +273,6 @@
     "2026-12-28": 8,
     "2026-12-29": 12,
     "2026-12-30": 12,
-    "2026-12-31": 3
+    "2026-12-31": 4
   }
 }
