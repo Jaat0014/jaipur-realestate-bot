@@ -101,7 +101,8 @@
     "0256014337c836b2",
     "4e22da8570990221",
     "510f1de0b457301f",
-    "fff2aec2b8aecf2d"
+    "fff2aec2b8aecf2d",
+    "76cfb55424bb0e95"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -205,7 +206,8 @@
     "Jaipur development body plans strategy to implement land allotment scheme",
     "Jaipur Development Authority to compensate unapproved colony to hasten Ring Road project",
     "Society pattas not enough as demolitions put JDA/JMC pattas in focus",
-    "JDA to take NCRPB loan on behalf of Jaipur Metro"
+    "JDA to take NCRPB loan on behalf of Jaipur Metro",
+    "Jaipur Development Authority (JDA) is a Governmental Authority: GST AAR Rajasthan"
   ],
   "recent_topic_ids": [
     "sikar_road_vidhyadhar_profile",
@@ -240,7 +242,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "poll",
     "news",
     "news",
@@ -250,11 +251,11 @@
     "poll",
     "news",
     "news",
-    "edu:buyer_guide"
+    "edu:buyer_guide",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
-    "2026-12-17": 5,
     "2026-12-18": 12,
     "2026-12-19": 12,
     "2026-12-20": 12,
@@ -267,6 +268,7 @@
     "2026-12-27": 12,
     "2026-12-28": 8,
     "2026-12-29": 12,
-    "2026-12-30": 12
+    "2026-12-30": 12,
+    "2026-12-31": 1
   }
 }
