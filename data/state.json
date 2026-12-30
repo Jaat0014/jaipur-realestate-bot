@@ -98,7 +98,8 @@
     "6ed7d081c9ccf4d3",
     "5de97f38ce3db439",
     "00dcc0dafc87ba0c",
-    "0256014337c836b2"
+    "0256014337c836b2",
+    "4e22da8570990221"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -199,7 +200,8 @@
     "Poor response to JDA’s three housing schemes",
     "JDA frees 40 bighas of govt land from encroachment",
     "JDA fined for not giving land possession to woman for 24 yrs",
-    "Jaipur development body plans strategy to implement land allotment scheme"
+    "Jaipur development body plans strategy to implement land allotment scheme",
+    "Jaipur Development Authority to compensate unapproved colony to hasten Ring Road project"
   ],
   "recent_topic_ids": [
     "sikar_road_vidhyadhar_profile",
@@ -233,7 +235,6 @@
     "poll_90b_meaning"
   ],
   "recent_post_types": [
-    "news",
     "poll",
     "news",
     "news",
@@ -244,9 +245,10 @@
     "news",
     "news",
     "edu:buyer_guide",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-17": 5,
     "2026-12-18": 12,
@@ -261,6 +263,6 @@
     "2026-12-27": 12,
     "2026-12-28": 8,
     "2026-12-29": 12,
-    "2026-12-30": 7
+    "2026-12-30": 8
   }
 }
