@@ -5,7 +5,21 @@
     <link>https://example.github.io/jaipur-realestate-bot/</link>
     <description>Automated educational &amp; news updates on Jaipur real estate (English, Hindi &amp; Hinglish).</description>
     <language>en-in</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:30:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:59:58 +0000</lastBuildDate>
+    <item>
+      <title>What Jaipur real estate educational topic should we cover in more detail next?</title>
+      <description>आप आगे जयपुर रियल एस्टेट के किस विषय पर विस्तार से जानकारी चाहते हैं?
+
+A) JDA, सोसायटी और RHB नियमों में अंतर
+B) जयपुर मेट्रो और रिंग रोड अपडेट्स
+C) प्रॉपर्टी डॉक्यूमेंट जांच चेकलिस्ट
+D) अलग-अलग इलाकों की सुविधा गाइड
+
+अपना उत्तर A/B/C/D कमेंट करें! #JaipurRealEstate</description>
+      <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-6526bf97ae545f0e</link>
+      <guid isPermaLink="false">jaipur-re-6526bf97ae545f0e</guid>
+      <pubDate>Thu, 31 Dec 2026 14:59:58 +0000</pubDate>
+    </item>
     <item>
       <title>Jaipur Development Authority to challenge HC order on master plan</title>
       <description>Jaipur Real Estate Update: Jaipur Development Authority to challenge HC order on master plan
@@ -428,16 +442,6 @@ D) सिर्फ दो गवाह होने पर
       <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-3ea47ba3620580f2</link>
       <guid isPermaLink="false">jaipur-re-3ea47ba3620580f2</guid>
       <pubDate>Sun, 27 Dec 2026 19:56:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jolt for plot owners as Jaipur Development Authority hikes regularisation charges for Prithvi Raj Na</title>
-      <description>Jaipur Real Estate Update: Jolt for plot owners as Jaipur Development Authority hikes regularisation charges for Prithvi Raj Nagar
-
-(Source: The Times of India)
-#JaipurRealEstate</description>
-      <link>https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRUIzS0JUcmFlZVdpNUNKQ3hKQ2lVWU51RnRuay05WDFieDlsWWdFcHR3cEdCMXRGcjNkdFNwSUZjQkRGNWN4LVotbG1IQk9TU19FRk5fdWVjUVlHa2RVeWc3bWNzY0k0OXhJYl9IMEFHVEFRSDBqeTRNSXk3bnJYZkxVOVNXTy1QTll3UnFISXQ3ck1ZeG9SWWQ3TGxmVnY0cm9yUF9PdExuOE1CQ19RYjhqNGg4cElZYmdZZ1B1dHRnNExoSjVhaDNvNXQwdjBWSjdF0gHYAUFVX3lxTE1qVUVoRlAyU1ZTYW0ydEdRLW9ZbWZ0UWZPbmhyY1U2YTZMc3FJaHN2S2RnX0lkWk9LNGJkUk5vX2Y2ZFFkRHF2Q3d1bjhLTVlCWmVqR09YSGdEZENjSTRwbFNGY2NsQVMzZXVmbnVVaEp1ek84MndiTjJVRm4ycHJZeWNQZE52bFlRdU5sZEF0Uk9iVzdScHQwakppRlNRbWtuYVM1dVRSLVBVQnV1eTlPYTNyU2E1djlOeDlXTlF1U1VTd0djbU5jZ0NvMXpPc0RlZzYwOHJwQw?oc=5</link>
-      <guid isPermaLink="false">jaipur-re-335ee6cafb3015ad</guid>
-      <pubDate>Sun, 27 Dec 2026 18:41:38 +0000</pubDate>
     </item>
   </channel>
 </rss>

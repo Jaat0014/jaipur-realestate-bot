@@ -244,14 +244,13 @@
     "mansarovar_extension_overview"
   ],
   "recent_poll_ids": [
-    "poll_next_topic_vote",
     "poll_carpet_vs_super",
     "poll_90b_meaning",
     "poll_jaipur_corridor_watch",
-    "poll_gpa_validity"
+    "poll_gpa_validity",
+    "poll_next_topic_vote"
   ],
   "recent_post_types": [
-    "poll",
     "news",
     "news",
     "edu:buyer_guide",
@@ -262,9 +261,10 @@
     "news",
     "edu:locality",
     "news",
-    "news"
+    "news",
+    "poll"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-18": 12,
     "2026-12-19": 12,
@@ -279,6 +279,6 @@
     "2026-12-28": 8,
     "2026-12-29": 12,
     "2026-12-30": 12,
-    "2026-12-31": 8
+    "2026-12-31": 9
   }
 }
