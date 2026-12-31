@@ -224,7 +224,6 @@
     "JDA to allot plots to Prez award winners"
   ],
   "recent_topic_ids": [
-    "sikar_road_vidhyadhar_profile",
     "home_loan_sanction_vs_legal_check",
     "plot_vs_apartment_jaipur",
     "tonk_road_sitapura_profile",
@@ -245,7 +244,8 @@
     "encumbrance_chain_of_title",
     "rera_rajasthan_check",
     "jaipur_metro_water_civic_check",
-    "mansarovar_extension_overview"
+    "mansarovar_extension_overview",
+    "sikar_road_vidhyadhar_profile"
   ],
   "recent_poll_ids": [
     "poll_carpet_vs_super",
@@ -255,7 +255,6 @@
     "poll_next_topic_vote"
   ],
   "recent_post_types": [
-    "edu:buyer_guide",
     "news",
     "news",
     "poll",
@@ -266,9 +265,10 @@
     "news",
     "poll",
     "news",
-    "news"
+    "news",
+    "edu:locality"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-18": 12,
     "2026-12-19": 12,
@@ -283,6 +283,6 @@
     "2026-12-28": 8,
     "2026-12-29": 12,
     "2026-12-30": 12,
-    "2026-12-31": 11
+    "2026-12-31": 12
   }
 }
