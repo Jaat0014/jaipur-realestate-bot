@@ -105,7 +105,8 @@
     "76cfb55424bb0e95",
     "07ecbb874e201d1a",
     "d9df6e60167d12f0",
-    "b7af4a8c6a16673b"
+    "b7af4a8c6a16673b",
+    "a2d1d932366d7e58"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -213,7 +214,8 @@
     "Jaipur Development Authority (JDA) is a Governmental Authority: GST AAR Rajasthan",
     "Rajasthan: UDH department extends construction period for JDA plots with repossession fee",
     "Raghvendra Singh Shekhawat Analyzes the Rapid Increase in Jaipur’s Property Prices",
-    "JDA takes control of land on JLN Marg, breaks illegal compound wall"
+    "JDA takes control of land on JLN Marg, breaks illegal compound wall",
+    "JDA allocates 2 plots for transport dept, one for BJP office"
   ],
   "recent_topic_ids": [
     "sikar_road_vidhyadhar_profile",
@@ -248,7 +250,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "poll",
     "news",
     "news",
@@ -258,9 +259,10 @@
     "poll",
     "news",
     "news",
-    "edu:locality"
+    "edu:locality",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-18": 12,
     "2026-12-19": 12,
@@ -275,6 +277,6 @@
     "2026-12-28": 8,
     "2026-12-29": 12,
     "2026-12-30": 12,
-    "2026-12-31": 6
+    "2026-12-31": 7
   }
 }
