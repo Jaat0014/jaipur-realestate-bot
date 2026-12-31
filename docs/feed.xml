@@ -5,7 +5,21 @@
     <link>https://example.github.io/jaipur-realestate-bot/</link>
     <description>Automated educational &amp; news updates on Jaipur real estate (English, Hindi &amp; Hinglish).</description>
     <language>en-in</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:45:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:29:11 +0000</lastBuildDate>
+    <item>
+      <title>Quick Quiz: Under RERA rules, which area metric represents the actual usable space inside your walls</title>
+      <description>क्विज: RERA नियमों के तहत दीवारों के अंदर की वास्तविक उपयोग योग्य जगह को क्या कहते हैं?
+
+A) सुपर बिल्ट-अप एरिया
+B) कार्पेट एरिया
+C) FAR एरिया
+D) सेटबैक एरिया
+
+अपना उत्तर A/B/C/D कमेंट करें! #JaipurRealEstate</description>
+      <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-2d08e008efeb7d26</link>
+      <guid isPermaLink="false">jaipur-re-2d08e008efeb7d26</guid>
+      <pubDate>Thu, 31 Dec 2026 21:29:11 +0000</pubDate>
+    </item>
     <item>
       <title>HC issues notices to UDH, JDA over ‘illegal’ orchid use</title>
       <description>Jaipur Real Estate Update: HC issues notices to UDH, JDA over ‘illegal’ orchid use
@@ -428,16 +442,6 @@ JDA अप्रूव्ड पट्टे वाली प्रॉपर्�
       <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-328f7b27090b7343</link>
       <guid isPermaLink="false">jaipur-re-328f7b27090b7343</guid>
       <pubDate>Mon, 28 Dec 2026 17:26:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wyndham Grand Jaipur Amer Gets RERA Approval as India’s First Approved Resort Project</title>
-      <description>Jaipur Real Estate Update: Wyndham Grand Jaipur Amer Gets RERA Approval as India’s First Approved Resort Project
-
-(Source: Asian Hospitality)
-#JaipurRealEstate</description>
-      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxPbmxFalVhUEZMX1RQUE9vZUhBSTh6Wm1laUNRS1Q2bXNvVFRJcFZDZDk2VHgwV2YxQ1NyeG5wRjhrenliSFVJejBVNFRMZzBEdDhTSWdiQUpaQ0dnZTVpWDhfMnZRbTg2MXQ5RGJ6b0lhRGVIMXdMZFB3YlN1TFJRaU9rS1NzT3lUellyZA?oc=5</link>
-      <guid isPermaLink="false">jaipur-re-b169fb6209f870bc</guid>
-      <pubDate>Mon, 28 Dec 2026 14:53:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
