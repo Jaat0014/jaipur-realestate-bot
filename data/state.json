@@ -111,7 +111,8 @@
     "27670be17f7b1743",
     "c6807226244b92de",
     "1436d8a1d587166b",
-    "8a8ee6773feb9b38"
+    "8a8ee6773feb9b38",
+    "a803481a18426bcc"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -225,7 +226,8 @@
     "JDA Commissoner Anandhi on leave, Prusty takes charge",
     "JDA to allot plots to Prez award winners",
     "Jaipur: Disputed colonies flourishing in PRN, JDA yet to take action",
-    "HC issues notices to UDH, JDA over ‘illegal’ orchid use"
+    "HC issues notices to UDH, JDA over ‘illegal’ orchid use",
+    "JDA to launch 8 new residential schemes in Jaipur: 4 schemes coming in March with 1200+ plots, 3 warehouse ..."
   ],
   "recent_topic_ids": [
     "home_loan_sanction_vs_legal_check",
@@ -260,7 +262,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "edu:locality",
     "news",
     "news",
@@ -270,9 +271,10 @@
     "edu:locality",
     "news",
     "news",
-    "poll"
+    "poll",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-19": 12,
     "2026-12-20": 12,
@@ -287,6 +289,6 @@
     "2026-12-29": 12,
     "2026-12-30": 12,
     "2026-12-31": 12,
-    "2027-01-01": 3
+    "2027-01-01": 4
   }
 }
