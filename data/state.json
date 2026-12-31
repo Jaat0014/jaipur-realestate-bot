@@ -106,7 +106,8 @@
     "07ecbb874e201d1a",
     "d9df6e60167d12f0",
     "b7af4a8c6a16673b",
-    "a2d1d932366d7e58"
+    "a2d1d932366d7e58",
+    "f218be163265aee1"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -215,7 +216,8 @@
     "Rajasthan: UDH department extends construction period for JDA plots with repossession fee",
     "Raghvendra Singh Shekhawat Analyzes the Rapid Increase in Jaipur’s Property Prices",
     "JDA takes control of land on JLN Marg, breaks illegal compound wall",
-    "JDA allocates 2 plots for transport dept, one for BJP office"
+    "JDA allocates 2 plots for transport dept, one for BJP office",
+    "Jaipur Development Authority to challenge HC order on master plan"
   ],
   "recent_topic_ids": [
     "sikar_road_vidhyadhar_profile",
@@ -249,7 +251,6 @@
     "poll_gpa_validity"
   ],
   "recent_post_types": [
-    "news",
     "poll",
     "news",
     "news",
@@ -260,9 +261,10 @@
     "news",
     "news",
     "edu:locality",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-18": 12,
     "2026-12-19": 12,
@@ -277,6 +279,6 @@
     "2026-12-28": 8,
     "2026-12-29": 12,
     "2026-12-30": 12,
-    "2026-12-31": 7
+    "2026-12-31": 8
   }
 }
