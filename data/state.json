@@ -109,7 +109,8 @@
     "a2d1d932366d7e58",
     "f218be163265aee1",
     "27670be17f7b1743",
-    "c6807226244b92de"
+    "c6807226244b92de",
+    "1436d8a1d587166b"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -221,7 +222,8 @@
     "JDA allocates 2 plots for transport dept, one for BJP office",
     "Jaipur Development Authority to challenge HC order on master plan",
     "JDA Commissoner Anandhi on leave, Prusty takes charge",
-    "JDA to allot plots to Prez award winners"
+    "JDA to allot plots to Prez award winners",
+    "Jaipur: Disputed colonies flourishing in PRN, JDA yet to take action"
   ],
   "recent_topic_ids": [
     "home_loan_sanction_vs_legal_check",
@@ -256,7 +258,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "poll",
     "news",
     "news",
@@ -266,11 +267,11 @@
     "poll",
     "news",
     "news",
-    "edu:locality"
+    "edu:locality",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
-    "2026-12-18": 12,
     "2026-12-19": 12,
     "2026-12-20": 12,
     "2026-12-21": 8,
@@ -283,6 +284,7 @@
     "2026-12-28": 8,
     "2026-12-29": 12,
     "2026-12-30": 12,
-    "2026-12-31": 12
+    "2026-12-31": 12,
+    "2027-01-01": 1
   }
 }
