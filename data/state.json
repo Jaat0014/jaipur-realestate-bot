@@ -108,7 +108,8 @@
     "b7af4a8c6a16673b",
     "a2d1d932366d7e58",
     "f218be163265aee1",
-    "27670be17f7b1743"
+    "27670be17f7b1743",
+    "c6807226244b92de"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -219,7 +220,8 @@
     "JDA takes control of land on JLN Marg, breaks illegal compound wall",
     "JDA allocates 2 plots for transport dept, one for BJP office",
     "Jaipur Development Authority to challenge HC order on master plan",
-    "JDA Commissoner Anandhi on leave, Prusty takes charge"
+    "JDA Commissoner Anandhi on leave, Prusty takes charge",
+    "JDA to allot plots to Prez award winners"
   ],
   "recent_topic_ids": [
     "sikar_road_vidhyadhar_profile",
@@ -253,7 +255,6 @@
     "poll_next_topic_vote"
   ],
   "recent_post_types": [
-    "news",
     "edu:buyer_guide",
     "news",
     "news",
@@ -264,9 +265,10 @@
     "news",
     "news",
     "poll",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-18": 12,
     "2026-12-19": 12,
@@ -281,6 +283,6 @@
     "2026-12-28": 8,
     "2026-12-29": 12,
     "2026-12-30": 12,
-    "2026-12-31": 10
+    "2026-12-31": 11
   }
 }
