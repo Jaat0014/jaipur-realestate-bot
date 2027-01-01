@@ -258,14 +258,13 @@
     "home_loan_sanction_vs_legal_check"
   ],
   "recent_poll_ids": [
-    "poll_90b_meaning",
     "poll_jaipur_corridor_watch",
     "poll_gpa_validity",
     "poll_next_topic_vote",
-    "poll_carpet_vs_super"
+    "poll_carpet_vs_super",
+    "poll_90b_meaning"
   ],
   "recent_post_types": [
-    "poll",
     "news",
     "news",
     "edu:locality",
@@ -276,9 +275,10 @@
     "news",
     "edu:myth_buster",
     "edu:buyer_guide",
-    "news"
+    "news",
+    "poll"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-19": 12,
     "2026-12-20": 12,
@@ -293,6 +293,6 @@
     "2026-12-29": 12,
     "2026-12-30": 12,
     "2026-12-31": 12,
-    "2027-01-01": 8
+    "2027-01-01": 9
   }
 }
