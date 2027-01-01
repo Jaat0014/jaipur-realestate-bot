@@ -232,7 +232,6 @@
     "Jaipur Master Plan 2047 delayed as JDA struggles to appoint consultant"
   ],
   "recent_topic_ids": [
-    "home_loan_sanction_vs_legal_check",
     "plot_vs_apartment_jaipur",
     "tonk_road_sitapura_profile",
     "jda_master_plan_zoning",
@@ -253,7 +252,8 @@
     "jaipur_metro_water_civic_check",
     "mansarovar_extension_overview",
     "sikar_road_vidhyadhar_profile",
-    "myth_high_fdi_or_guaranteed_return"
+    "myth_high_fdi_or_guaranteed_return",
+    "home_loan_sanction_vs_legal_check"
   ],
   "recent_poll_ids": [
     "poll_90b_meaning",
@@ -264,7 +264,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "poll",
     "news",
     "news",
@@ -274,9 +273,10 @@
     "poll",
     "news",
     "news",
-    "edu:myth_buster"
+    "edu:myth_buster",
+    "edu:buyer_guide"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-19": 12,
     "2026-12-20": 12,
@@ -291,6 +291,6 @@
     "2026-12-29": 12,
     "2026-12-30": 12,
     "2026-12-31": 12,
-    "2027-01-01": 6
+    "2027-01-01": 7
   }
 }
