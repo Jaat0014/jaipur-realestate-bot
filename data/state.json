@@ -115,7 +115,8 @@
     "a803481a18426bcc",
     "a21c3c20df13ecbf",
     "4980c4399df7cadb",
-    "7e1963f308c836b5"
+    "7e1963f308c836b5",
+    "61932d4ed21b4891"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -233,7 +234,8 @@
     "JDA to launch 8 new residential schemes in Jaipur: 4 schemes coming in March with 1200+ plots, 3 warehouse ...",
     "Jaipur Master Plan 2047 delayed as JDA struggles to appoint consultant",
     "Jda: Metro Enclave Plot Owners To Receive Lease Deeds Soon | Jaipur News",
-    "As JDA set to issue land acquisition notice, NWR starts civil work on plot"
+    "As JDA set to issue land acquisition notice, NWR starts civil work on plot",
+    "Few investors for JDA's housing schemes"
   ],
   "recent_topic_ids": [
     "plot_vs_apartment_jaipur",
@@ -267,7 +269,6 @@
     "poll_90b_meaning"
   ],
   "recent_post_types": [
-    "news",
     "edu:locality",
     "news",
     "news",
@@ -278,9 +279,10 @@
     "edu:buyer_guide",
     "news",
     "poll",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-19": 12,
     "2026-12-20": 12,
@@ -295,6 +297,6 @@
     "2026-12-29": 12,
     "2026-12-30": 12,
     "2026-12-31": 12,
-    "2027-01-01": 10
+    "2027-01-01": 11
   }
 }
