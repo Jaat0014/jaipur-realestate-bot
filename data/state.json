@@ -235,7 +235,6 @@
     "home_loan_sanction_vs_legal_check",
     "plot_vs_apartment_jaipur",
     "tonk_road_sitapura_profile",
-    "myth_high_fdi_or_guaranteed_return",
     "jda_master_plan_zoning",
     "carpet_loading_calculation_tip",
     "mutation_namantaran_explained",
@@ -253,7 +252,8 @@
     "rera_rajasthan_check",
     "jaipur_metro_water_civic_check",
     "mansarovar_extension_overview",
-    "sikar_road_vidhyadhar_profile"
+    "sikar_road_vidhyadhar_profile",
+    "myth_high_fdi_or_guaranteed_return"
   ],
   "recent_poll_ids": [
     "poll_90b_meaning",
@@ -263,7 +263,6 @@
     "poll_carpet_vs_super"
   ],
   "recent_post_types": [
-    "edu:locality",
     "news",
     "news",
     "poll",
@@ -274,9 +273,10 @@
     "news",
     "poll",
     "news",
-    "news"
+    "news",
+    "edu:myth_buster"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-19": 12,
     "2026-12-20": 12,
@@ -291,6 +291,6 @@
     "2026-12-29": 12,
     "2026-12-30": 12,
     "2026-12-31": 12,
-    "2027-01-01": 5
+    "2027-01-01": 6
   }
 }
