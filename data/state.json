@@ -117,7 +117,8 @@
     "4980c4399df7cadb",
     "7e1963f308c836b5",
     "61932d4ed21b4891",
-    "ac9a664cc1a6b6bf"
+    "ac9a664cc1a6b6bf",
+    "0707f76e6d5e5181"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -237,7 +238,8 @@
     "Jda: Metro Enclave Plot Owners To Receive Lease Deeds Soon | Jaipur News",
     "As JDA set to issue land acquisition notice, NWR starts civil work on plot",
     "Few investors for JDA's housing schemes",
-    "Jaipur: JDA to launch new residential scheme on Kalwar Road in December"
+    "Jaipur: JDA to launch new residential scheme on Kalwar Road in December",
+    "Jaipur: 10 years on, Amrit Kunj plot owners to get alternate land"
   ],
   "recent_topic_ids": [
     "tonk_road_sitapura_profile",
@@ -271,7 +273,6 @@
     "poll_90b_meaning"
   ],
   "recent_post_types": [
-    "news",
     "poll",
     "news",
     "news",
@@ -282,9 +283,10 @@
     "news",
     "news",
     "edu:buyer_guide",
+    "news",
     "news"
   ],
-  "last_language": "english",
+  "last_language": "mix",
   "daily_counts": {
     "2026-12-20": 12,
     "2026-12-21": 8,
@@ -299,6 +301,6 @@
     "2026-12-30": 12,
     "2026-12-31": 12,
     "2027-01-01": 11,
-    "2027-01-02": 2
+    "2027-01-02": 3
   }
 }
