@@ -120,7 +120,8 @@
     "ac9a664cc1a6b6bf",
     "0707f76e6d5e5181",
     "16adea0bf5b955a6",
-    "b5b4590239535a74"
+    "b5b4590239535a74",
+    "26f332f35d9af003"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -243,7 +244,8 @@
     "Jaipur: JDA to launch new residential scheme on Kalwar Road in December",
     "Jaipur: 10 years on, Amrit Kunj plot owners to get alternate land",
     "Reliance Retail divests property mgmt arm to Jaipur Enclave for Rs.274-Cr",
-    "Jaipur real estate firm approaches Lokayukta over illegal land partition"
+    "Jaipur real estate firm approaches Lokayukta over illegal land partition",
+    "Amritsar, Jaipur among 17 emerging real estate hotspots across India – Is your city in the list?"
   ],
   "recent_topic_ids": [
     "jda_master_plan_zoning",
@@ -277,7 +279,6 @@
     "poll_jaipur_corridor_watch"
   ],
   "recent_post_types": [
-    "edu:buyer_guide",
     "news",
     "poll",
     "news",
@@ -288,9 +289,10 @@
     "poll",
     "news",
     "news",
-    "edu:locality"
+    "edu:locality",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-20": 12,
     "2026-12-21": 8,
@@ -305,6 +307,6 @@
     "2026-12-30": 12,
     "2026-12-31": 12,
     "2027-01-01": 11,
-    "2027-01-02": 7
+    "2027-01-02": 8
   }
 }
