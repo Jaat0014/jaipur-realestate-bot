@@ -246,7 +246,6 @@
     "Jaipur real estate firm approaches Lokayukta over illegal land partition"
   ],
   "recent_topic_ids": [
-    "tonk_road_sitapura_profile",
     "jda_master_plan_zoning",
     "carpet_loading_calculation_tip",
     "mutation_namantaran_explained",
@@ -267,7 +266,8 @@
     "sikar_road_vidhyadhar_profile",
     "myth_high_fdi_or_guaranteed_return",
     "home_loan_sanction_vs_legal_check",
-    "plot_vs_apartment_jaipur"
+    "plot_vs_apartment_jaipur",
+    "tonk_road_sitapura_profile"
   ],
   "recent_poll_ids": [
     "poll_gpa_validity",
@@ -277,7 +277,6 @@
     "poll_jaipur_corridor_watch"
   ],
   "recent_post_types": [
-    "edu:myth_buster",
     "edu:buyer_guide",
     "news",
     "poll",
@@ -288,9 +287,10 @@
     "news",
     "poll",
     "news",
-    "news"
+    "news",
+    "edu:locality"
   ],
-  "last_language": "mix",
+  "last_language": "hindi",
   "daily_counts": {
     "2026-12-20": 12,
     "2026-12-21": 8,
@@ -305,6 +305,6 @@
     "2026-12-30": 12,
     "2026-12-31": 12,
     "2027-01-01": 11,
-    "2027-01-02": 6
+    "2027-01-02": 7
   }
 }

@@ -5,7 +5,18 @@
     <link>https://example.github.io/jaipur-realestate-bot/</link>
     <description>Automated educational &amp; news updates on Jaipur real estate (English, Hindi &amp; Hinglish).</description>
     <language>en-in</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:41:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:13:56 +0000</lastBuildDate>
+    <item>
+      <title>Corridor Watch: Tonk Road, Pratap Nagar &amp; Sitapura Belt</title>
+      <description>कॉरिडोर गाइड: टोंक रोड, प्रताप नगर और सीतापुरा बेल्ट
+
+शिक्षा और औद्योगिक केंद्र किराये की मांग को सहारा देते हैं, फिर भी स्थानीय नगर निगम सेवाएं अवश्य जांचें।
+
+#TonkRoad #PratapNagar</description>
+      <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-acfa5bf9f0ffcb19</link>
+      <guid isPermaLink="false">jaipur-re-acfa5bf9f0ffcb19</guid>
+      <pubDate>Sat, 02 Jan 2027 10:13:56 +0000</pubDate>
+    </item>
     <item>
       <title>Jaipur real estate firm approaches Lokayukta over illegal land partition</title>
       <description>Jaipur Real Estate Update: Jaipur real estate firm approaches Lokayukta over illegal land partition
@@ -432,16 +443,6 @@ D) प्रॉपर्टी बीमा पॉलिसी
       <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-bad380d45ecd703a</link>
       <guid isPermaLink="false">jaipur-re-bad380d45ecd703a</guid>
       <pubDate>Tue, 29 Dec 2026 21:53:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Poor response to JDA’s three housing schemes</title>
-      <description>Jaipur Real Estate Update: Poor response to JDA’s three housing schemes
-
-(Source: The Times of India)
-#JaipurRealEstate</description>
-      <link>https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2ZfLUNEWkxEUjVLY0RoZ2toSFpkRnJncm8zY0wxTjludzBvYU5MbXpOWnFYaGw2aExFSVBIc3hYaGhNcy1MTUp0VnlNcHNJZWVIZjJVblZLbVNNUXF5T0pmMFFpME9INE1paXgyZksxQ1ZEZEtXUVhzT3dQOTZ6RDIwZktUSEY4ajB4M0hJbzJkMjBJR2QzcTJ5QWRzTVBIY2xaZ0hNWGl1bDdKMExEeFpCSTJ5d2_SAbwBQVVfeXFMT2YxX21MV0hubnZpUjNYMy1nRmh4Vl8zUndVWTNzdlAzaUNUV3M3SFhYNzhjQWZHbHI4V1dRVU5kXzI3NTdnTUVpVG5RZmRocjNibHBXYkR0amlFSU5ERm5fWXI2UEtLaV82UDlWTjVsalJodEhCeU5HdUJ4UGNpbmxBaFBOazJic2tNNDNoZ2Q3MWZrUDMzSnpWNlhDeE83OW5tUmVVR2E5ZTRfQVFNTlFYUnVkT2xPd0N4cXA?oc=5</link>
-      <guid isPermaLink="false">jaipur-re-55ef210ba74e35f0</guid>
-      <pubDate>Tue, 29 Dec 2026 21:02:09 +0000</pubDate>
     </item>
   </channel>
 </rss>
