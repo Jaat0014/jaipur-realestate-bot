@@ -5,7 +5,21 @@
     <link>https://example.github.io/jaipur-realestate-bot/</link>
     <description>Automated educational &amp; news updates on Jaipur real estate (English, Hindi &amp; Hinglish).</description>
     <language>en-in</language>
-    <lastBuildDate>Sat, 02 Jan 2027 12:40:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:12:40 +0000</lastBuildDate>
+    <item>
+      <title>Quick Quiz: Does an unregistered notarized agreement alone transfer legal ownership of a plot?</title>
+      <description>क्विज: क्या केवल नोटरी एग्रीमेंट से प्लॉट का कानूनी मालिकाना हक ट्रांसफर हो जाता है?
+
+A) हां, हमेशा
+B) नहीं, पंजीकृत सेल डीड (रजिस्ट्री) जरूरी है
+C) सिर्फ 100 गज से छोटे प्लॉट में
+D) सिर्फ दो गवाह होने पर
+
+अपना उत्तर A/B/C/D कमेंट करें! #JaipurRealEstate</description>
+      <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-af1489774bd986ad</link>
+      <guid isPermaLink="false">jaipur-re-af1489774bd986ad</guid>
+      <pubDate>Sat, 02 Jan 2027 14:12:40 +0000</pubDate>
+    </item>
     <item>
       <title>Jaipur Gems CEO buys two flats for ₹160 crore in Worli's Three Sixty West</title>
       <description>Jaipur Real Estate Update: Jaipur Gems CEO buys two flats for ₹160 crore in Worli's Three Sixty West
@@ -429,16 +443,6 @@ D) सीकर रोड / रिंग रोड बेल्ट
       <link>https://example.github.io/jaipur-realestate-bot#jaipur-re-529dc37adde1e84e</link>
       <guid isPermaLink="false">jaipur-re-529dc37adde1e84e</guid>
       <pubDate>Wed, 30 Dec 2026 10:37:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>JDA fined for not giving land possession to woman for 24 yrs</title>
-      <description>Jaipur Real Estate Update: JDA fined for not giving land possession to woman for 24 yrs
-
-(Source: The Times of India)
-#JaipurRealEstate</description>
-      <link>https://news.google.com/rss/articles/CBMizwFBVV95cUxObTJ1UVo5c0htMzhvZm41S3hUakhtWXhnbEpqVmJsRzMxcjkyV0NFc2RxZEVGeXZGd3FhLTdsSmdJREsxaDVJcEtGbkJBSkltR3ZSVjRVUEdYLTdrVlZyWm5YSl9VRU5rWkxUNEhEaHNVUnVzemIyX2V6Q0tUQVRZTExnVTREcl9NY2tTZTNoQ3JnT1BUU2JaQzNTdVlTZGFsRlh4eU5OMmtRN01CMEc1Wm4yMzZac2ZKWEZMdDJzcTB2ZzdLQlUyTWRrYXpFUTjSAdQBQVVfeXFMTXB1RlpqNE05SnR4bWFyamVQRGpzc2RvdGZBWVJ6ZUw1RHF3VDhlUmlnM09nRVlMc0ZWTERydmV0TF9EM0hHemRZZlpyal9zV0FrUUItNVZYeU0wYWZZSjdIX1Y5cjRkRTMyODEtTzNtQWVQY3lPd3Q4cXVuaVRBRi1fclY3SEJIcEh1aGpxUUhDYjlUczc3QmFqMEp1OVYwUXYzMUl6SWtFMXUxbzBwOGJ1YWgyOGpia0tibTQ2anlSbnBXNzZsR3NheTRRemtJRm1qUEM?oc=5</link>
-      <guid isPermaLink="false">jaipur-re-efd2251fb331ba0a</guid>
-      <pubDate>Wed, 30 Dec 2026 08:52:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
