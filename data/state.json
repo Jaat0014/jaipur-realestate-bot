@@ -122,7 +122,8 @@
     "16adea0bf5b955a6",
     "b5b4590239535a74",
     "26f332f35d9af003",
-    "652bcd5bb87117f3"
+    "652bcd5bb87117f3",
+    "4de4667a8a0fdbe8"
   ],
   "seen_news_titles": [
     "Jaipur’s Real Estate Story: Beyond Homes, a Commercial Market Takes Shape",
@@ -247,7 +248,8 @@
     "Reliance Retail divests property mgmt arm to Jaipur Enclave for Rs.274-Cr",
     "Jaipur real estate firm approaches Lokayukta over illegal land partition",
     "Amritsar, Jaipur among 17 emerging real estate hotspots across India – Is your city in the list?",
-    "Jaipur Gems CEO buys two flats for ₹160 crore in Worli's Three Sixty West"
+    "Jaipur Gems CEO buys two flats for ₹160 crore in Worli's Three Sixty West",
+    "JDA colonies lack basic amenities even after years"
   ],
   "recent_topic_ids": [
     "jda_master_plan_zoning",
@@ -282,7 +284,6 @@
   ],
   "recent_post_types": [
     "news",
-    "news",
     "edu:buyer_guide",
     "news",
     "news",
@@ -292,9 +293,10 @@
     "edu:locality",
     "news",
     "news",
-    "poll"
+    "poll",
+    "news"
   ],
-  "last_language": "hindi",
+  "last_language": "english",
   "daily_counts": {
     "2026-12-20": 12,
     "2026-12-21": 8,
@@ -309,6 +311,6 @@
     "2026-12-30": 12,
     "2026-12-31": 12,
     "2027-01-01": 11,
-    "2027-01-02": 10
+    "2027-01-02": 11
   }
 }
